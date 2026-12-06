@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.31",
-  "releasedAt": "2026-12-06T18:09:44.544Z",
-  "notes": "Casteri studio 0.4.31 — прогрев: короткий негативный просмотр иностранных Reels и Explore по русскому запросу",
+  "version": "0.4.32",
+  "releasedAt": "2026-12-06T19:18:34.836Z",
+  "notes": "Casteri studio 0.4.32 — защита: отлёжка 48 ч и 200 минут прогрева, предупреждение при снятии",
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.31.zip",
-    "size": 3371803,
-    "sha256": "405f6a600d023a5be6f19509c68927abf88b109d890f04dad7fdbcd70cd29654"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.32.zip",
+    "size": 3373248,
+    "sha256": "0282584ca39b5feb7b5b2a0939fe8e1bc1762ad860ddc26075f8cb7f9a508645"
   },
   "installer": {
-    "url": "https://casteri.pro/studio-api/download/CASTERI-Instagram-0.4.31-Windows-x64.zip",
-    "size": 164890265,
-    "sha256": "5692e8cee5dc1d1f84cedcdcf7c626b4274c951225d48a3f2cf8696b4254465d"
+    "url": "https://casteri.pro/studio-api/download/CASTERI-Instagram-0.4.32-Windows-x64.zip",
+    "size": 164891799,
+    "sha256": "6b87c3b40390189fc44e4d31cd93f766410cb533ceb472be47d5ab8d67c0ebed"
   },
-  "signature": "OKHgTqK5Lfs3FkoYt6c5hx6TAZbIt7XNzs9pP9SkftDrecodcGPOTBs1mOqg+RRFeku1jS3PRygFGsMakVC9CA=="
+  "signature": "iUxylIkrOfh/JYPmBSTSK/Ch0uOXtfjvx3hDYgwO9DnP4jIT270iTLwWPQhqRh5z6j3YyQRxYNWfpK3h7BU8AQ=="
 }
