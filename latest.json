@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.36",
-  "releasedAt": "2026-12-06T22:33:30.422Z",
-  "notes": "Casteri studio 0.4.36 — прогрев: дата срока в формате ДД.ММ.ГГГГ, равные просветы в автопрогреве",
+  "version": "0.4.37",
+  "releasedAt": "2026-12-06T23:00:21.511Z",
+  "notes": "Casteri studio 0.4.37 — прогрев: реакции над комментариями и до 9 ключевых запросов",
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.36.zip",
-    "size": 3379020,
-    "sha256": "eb993861ca5ca26869f562627c06ea30b60fb94dc3ce95cf0347ef5c50f1f8be"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.37.zip",
+    "size": 3379374,
+    "sha256": "d44d3b0f2576b7cff0a44d9aeabeabf0816f1c0fad8e67242b9b3ec5cf8cb5bb"
   },
   "installer": {
-    "url": "https://casteri.pro/studio-api/download/CASTERI-Instagram-0.4.36-Windows-x64.zip",
-    "size": 164897571,
-    "sha256": "6e1189c8871c536734b59e75034d358f954eb03e5ec4d8a62ffbb9046ba5137a"
+    "url": "https://casteri.pro/studio-api/download/CASTERI-Instagram-0.4.37-Windows-x64.zip",
+    "size": 164897961,
+    "sha256": "a042df5f983825cc580c91dea260351a792238e683cbb4ba5bbcea2a4fa4dfa6"
   },
-  "signature": "lqPWwuPhQRpgA9nRSxit1eNoUKvghb4WrOSq4KRckzh9n9YrlLgE/L7YsEWegh50b8DxS5FWqwbqu1fUtvoaDQ=="
+  "signature": "1jyiKyKMNnr3ImMO4fXgjPYMk7X//OtoyymyCjXZ9ejCJaFXtoJwVr5k6v7hNa1WjQZmgh2yex+5sew7vT+FDw=="
 }
