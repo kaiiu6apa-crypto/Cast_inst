@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.28",
-  "releasedAt": "2026-12-06T15:42:35.595Z",
-  "notes": "Casteri studio 0.4.28 — прогрев: статистика прошлого сеанса и только русские авторы",
+  "version": "0.4.29",
+  "releasedAt": "2026-12-06T15:54:32.375Z",
+  "notes": "Casteri studio 0.4.29 — прогрев: русские карусели и перезапуск после деплоя",
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.28.zip",
-    "size": 3366398,
-    "sha256": "f263d38eb2f4002dd43ce692303641e02ee167e46db5c22836dbcddd8981256f"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.29.zip",
+    "size": 3366533,
+    "sha256": "489bfeb36ad9cd1f4a96dc2509293a47344e1e07b5adce2299bab3ebe9b62611"
   },
   "installer": {
-    "url": "https://casteri.pro/studio-api/download/CASTERI-Instagram-0.4.28-Windows-x64.zip",
-    "size": 164884441,
-    "sha256": "4fa88afc9b5390414039c84e9d66d4d6d11a62c81b5ee5347a1be2ded0dab756"
+    "url": "https://casteri.pro/studio-api/download/CASTERI-Instagram-0.4.29-Windows-x64.zip",
+    "size": 164884576,
+    "sha256": "5bd531e7542b8d11952b45553ff9172409f931dc54e775a962c0ebb07f76633b"
   },
-  "signature": "OCEUwb73hAqAj0eCMORxIN+HPPHZ+To4wJSF4UL/UyCyRFxJzbTjG1D+EaK68V9TetAkCr7sqt/L6C16TwFuDw=="
+  "signature": "hIbRB87eu/4kTgjJ46Kt2/RNL8TcoTfoyme1m1tchYD10jE8FJIm6/xhcR6hBepqaYTZEk/mIsGTaWx4pmMXBA=="
 }
