@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.33",
-  "releasedAt": "2026-12-06T19:44:58.733Z",
-  "notes": "Casteri studio 0.4.33 — баланс: кнопка «Пополнить» на наведении и связь с администратором",
+  "version": "0.4.34",
+  "releasedAt": "2026-12-06T21:55:44.427Z",
+  "notes": "Casteri studio 0.4.34 — обновление приложения",
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.33.zip",
-    "size": 3376595,
-    "sha256": "d493cd8521868df518a0a537996e4491373d0bf5b5659f953a1de014d5186b25"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.34.zip",
+    "size": 3378861,
+    "sha256": "381297174f57445ee3f86f4bf9d39711267ca757b49d254219bf626854d64b33"
   },
   "installer": {
-    "url": "https://casteri.pro/studio-api/download/CASTERI-Instagram-0.4.33-Windows-x64.zip",
-    "size": 164895146,
-    "sha256": "fa83c13c250bb281764c0ad508def62c920132956bc6e21a2ebc20651be863b1"
+    "url": "https://casteri.pro/studio-api/download/CASTERI-Instagram-0.4.34-Windows-x64.zip",
+    "size": 164897412,
+    "sha256": "ba9d174021782a8c8dc95fb0f3a726cbe0b48686a05dffa4ee6eef4679ea023e"
   },
-  "signature": "6xiFDNRVLF1gQOF1VxhJqVBuGQm7MtQSbccyON1T/odYSBhghS0a8CkEd0j7edIbmuM8Z0hBmKXH3iLM9EvsDw=="
+  "signature": "GYDZTSCNM9fuDS9A3czl8EMJSrESyCdXY6PpqVv4W5YZLlYHHHtyADpN4BQ+llaw0uc4xhM093LcxVSxM7iODg=="
 }
