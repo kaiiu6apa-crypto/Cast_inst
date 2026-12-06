@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "product": "casteri-studio",
+  "version": "0.4.20",
+  "releasedAt": "2026-12-06T03:17:18.211Z",
+  "notes": "Вход через бота на сервере, обновления по подписанному манифесту",
+  "package": {
+    "url": "https://github.com/kaiiu6apa-crypto/casteri-releases/releases/download/v0.4.20/app-0.4.20.zip",
+    "size": 3367119,
+    "sha256": "1ec99da23e3e230222596459265d1cde68fe02b557e4b8f90a59b0ce0824e545"
+  },
+  "installer": {
+    "url": "https://github.com/kaiiu6apa-crypto/casteri-releases/releases/download/v0.4.20/CASTERI-Instagram-0.4.20-Windows-x64.zip",
+    "size": 164884435,
+    "sha256": "996524d2070338dcca4c868b9dd853eda13b61982bd01875b20b928387fff275"
+  },
+  "signature": "ahDPhFufaaL8m6wIMVJxi+DPQuawH4oVD5XiqNiFPhwO8xZbEMDO7U1fF19KA+P3Ro7GByB4dAHi4ISvwaxxAg=="
+}
