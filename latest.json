@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.32",
-  "releasedAt": "2026-12-06T19:18:34.836Z",
-  "notes": "Casteri studio 0.4.32 — защита: отлёжка 48 ч и 200 минут прогрева, предупреждение при снятии",
+  "version": "0.4.33",
+  "releasedAt": "2026-12-06T19:44:58.733Z",
+  "notes": "Casteri studio 0.4.33 — баланс: кнопка «Пополнить» на наведении и связь с администратором",
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.32.zip",
-    "size": 3373248,
-    "sha256": "0282584ca39b5feb7b5b2a0939fe8e1bc1762ad860ddc26075f8cb7f9a508645"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.33.zip",
+    "size": 3376595,
+    "sha256": "d493cd8521868df518a0a537996e4491373d0bf5b5659f953a1de014d5186b25"
   },
   "installer": {
-    "url": "https://casteri.pro/studio-api/download/CASTERI-Instagram-0.4.32-Windows-x64.zip",
-    "size": 164891799,
-    "sha256": "6b87c3b40390189fc44e4d31cd93f766410cb533ceb472be47d5ab8d67c0ebed"
+    "url": "https://casteri.pro/studio-api/download/CASTERI-Instagram-0.4.33-Windows-x64.zip",
+    "size": 164895146,
+    "sha256": "fa83c13c250bb281764c0ad508def62c920132956bc6e21a2ebc20651be863b1"
   },
-  "signature": "iUxylIkrOfh/JYPmBSTSK/Ch0uOXtfjvx3hDYgwO9DnP4jIT270iTLwWPQhqRh5z6j3YyQRxYNWfpK3h7BU8AQ=="
+  "signature": "6xiFDNRVLF1gQOF1VxhJqVBuGQm7MtQSbccyON1T/odYSBhghS0a8CkEd0j7edIbmuM8Z0hBmKXH3iLM9EvsDw=="
 }
