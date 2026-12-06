@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.22",
-  "releasedAt": "2026-12-06T03:32:54.035Z",
-  "notes": "Защита кода в публичной сборке, репозиторий Cast_inst",
+  "version": "0.4.24",
+  "releasedAt": "2026-12-06T03:41:27.668Z",
+  "notes": "Скачивание и обновления через casteri.pro, защита кода",
   "package": {
-    "url": "https://github.com/kaiiu6apa-crypto/Cast_inst/releases/download/v0.4.22/app-0.4.22.zip",
-    "size": 3432111,
-    "sha256": "a767bcdb4989e7de9067ebd22e9ecc42b749592aefd9aba99d17e30635bfbb6d"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.24.zip",
+    "size": 3433363,
+    "sha256": "4c63b725bcf88f22a15d7752fd3da66a881ba2d8e1b47776c0b93d46287425c7"
   },
   "installer": {
-    "url": "https://github.com/kaiiu6apa-crypto/Cast_inst/releases/download/v0.4.22/CASTERI-Instagram-0.4.22-Windows-x64.zip",
-    "size": 164949427,
-    "sha256": "d9fb3c20bced47cc6b9c70fe4f8b0fc01c354999f875438cc873d537311ac09a"
+    "url": "https://casteri.pro/studio-api/download/CASTERI-Instagram-0.4.24-Windows-x64.zip",
+    "size": 164950707,
+    "sha256": "f147ac756aaff8469a06d2d9a47ff6541e144bdf3edd5870804b1e4f8cc54a75"
   },
-  "signature": "P/D4kf5LB+MLzCLcTAe+NU1+w+yflXY1vwAeUYNyUJolIUVA0V31phnTawL9vPNeQ9WCD1kTgWWHd/AOIPLZCQ=="
+  "signature": "AKz7I+qmILnkFW9dPR13sOm6U6fqFLaAiS5ith00aeGU/F21eNZ2DBP384wb8kXCi/kzIJt5tn4m2janTnPdBQ=="
 }
