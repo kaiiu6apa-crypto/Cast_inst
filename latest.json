@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.43",
-  "releasedAt": "2026-12-07T14:30:24.430Z",
-  "notes": "Casteri studio 0.4.43 — прокси без пересечений, прогресс волн, пауза и отмена публикаций",
+  "version": "0.4.44",
+  "releasedAt": "2026-12-07T17:08:28.505Z",
+  "notes": "Casteri studio 0.4.44 — обновление приложения",
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.43.zip",
-    "size": 3391108,
-    "sha256": "3c804a9142914a193fc2707e2ca389c1898098daed41762825b946cc4f46a939"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.44.zip",
+    "size": 3392102,
+    "sha256": "2cb19a464ee8f12b4bbeac0ef984d9e44ea4c6e82c0740fdd6a5d2a5844cbd3b"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.43.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.43.exe",
-    "size": 165097984,
-    "sha256": "386075c1b022d757959366a501d6c7ff4a359aaada9f2f30ce1453e3e25db2b0"
+    "name": "Casteri-Studio-Setup-0.4.44.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.44.exe",
+    "size": 165099008,
+    "sha256": "156d47afbe1395f861e0dbb7cbe5a91f58bd884855387f8af00bc61cbcd3702b"
   },
-  "signature": "c+XZ1AY0yqvQyCbRJgBJ0ctCC3rSEI4FIklSBrGQpZm9rsvGNVGxju43lSwCB3NKmmvs1ggrrX0uY3IzoIrMBQ=="
+  "signature": "OJ/O3puGpOZjlUtSVAaJYC24mZ9Vp8+DNsCFwO5UXjr5UCn2BkwBK7qUwQt32XTmXtzVZO706ynCuaNpDt+2Bw=="
 }
