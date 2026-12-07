@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.39",
-  "releasedAt": "2026-12-07T01:14:09.970Z",
-  "notes": "Casteri studio 0.4.39 — прогрев: параметры, статистика и журнал — во вкладке «Настройки», в «Аккаунтах» только карточки",
+  "version": "0.4.40",
+  "releasedAt": "2026-12-07T04:00:46.930Z",
+  "notes": "Casteri studio 0.4.40 — свойства EXE: Casteri Studio вместо Electron",
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.39.zip",
-    "size": 3385976,
-    "sha256": "ac58e5ab3f4205dd594e32947066d6283993fc20e9cfaf16b3c620ecf315e6f1"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.40.zip",
+    "size": 3385986,
+    "sha256": "c84cc3bb89b961728d7958f7e599a0f47426331f0d8d7038d88260e18fa49cbb"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.39.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.39.exe",
-    "size": 165092864,
-    "sha256": "a17145107ecc23db2d04e25d3274e0aff1ca79904c6f99a499cfb7f9c255e341"
+    "name": "Casteri-Studio-Setup-0.4.40.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.40.exe",
+    "size": 165092352,
+    "sha256": "6c95ecf817a656bb97a77149368f16d0c29ecdafba52cb0fc9abee9a7d98181a"
   },
-  "signature": "0D3B1CMrFt5GfHZVa+hk35IdlGbgrctCqfGQYxQ1DrN48+AJZtlFhs/BLT1l6o0PSVk+DZBCLhJzvgUdjCubDw=="
+  "signature": "vPJOeCdK8mlAfDDeerDADhrawN5XDoAqch/M5prXcCng0YzpZMvQwsy9gl+fmhb7nEwOmcTcl0RO2I3v6EipCQ=="
 }
