@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.41",
-  "releasedAt": "2026-12-07T04:30:25.665Z",
-  "notes": "Casteri studio 0.4.41 — обновление приложения",
+  "version": "0.4.42",
+  "releasedAt": "2026-12-07T05:28:00.539Z",
+  "notes": "Casteri studio 0.4.42 — очередь прогрева и публикаций; бот: кнопка «Как это работает»",
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.41.zip",
-    "size": 3385794,
-    "sha256": "a9b874e0561e5e15e3adeb2f88025314827eb7a93a99dcd8ec1c5dcb56105c40"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.42.zip",
+    "size": 3387850,
+    "sha256": "fcbe081d35f7873843664e0369d2a4a89a8922b6ce4605ba38184d0d0c2d9311"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.41.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.41.exe",
-    "size": 165092352,
-    "sha256": "5bc18dad64c499ad75cca1a4270ed7f4ba9360f8e9203ba68b96e650156dd071"
+    "name": "Casteri-Studio-Setup-0.4.42.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.42.exe",
+    "size": 165094912,
+    "sha256": "bd06abdcd748a0489a5b8ce0ceeb91342f26974b4e142e34b97ee79211b59771"
   },
-  "signature": "+o7vsfpevlZCY44uuzGKcW72Vyh4jdqilTYM3DDqQStjQ1xQLeB+pNa2g38mLZF/qlK5HZtkXtZTFtqjUyxxCQ=="
+  "signature": "aBFdJgtKJ597eadk1iyQnvTe2cuROVGA7XQJKpSyN+BMxmOOLiHNS2xGOjJrg0NQo8/sWb38LxZYObSTTa2HBQ=="
 }
