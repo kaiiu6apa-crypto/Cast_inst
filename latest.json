@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.37",
-  "releasedAt": "2026-12-06T23:00:21.511Z",
-  "notes": "Casteri studio 0.4.37 — прогрев: реакции над комментариями и до 9 ключевых запросов",
+  "version": "0.4.38",
+  "releasedAt": "2026-12-07T00:29:15.807Z",
+  "notes": "Casteri studio 0.4.38 — Скачать AdsPower и проверка антидетекта",
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.37.zip",
-    "size": 3379374,
-    "sha256": "d44d3b0f2576b7cff0a44d9aeabeabf0816f1c0fad8e67242b9b3ec5cf8cb5bb"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.38.zip",
+    "size": 3385894,
+    "sha256": "c11858f8dbb5665c00acedcda23031ab3c83be9c54363d9fd45af8e23f1085a7"
   },
   "installer": {
-    "url": "https://casteri.pro/studio-api/download/CASTERI-Instagram-0.4.37-Windows-x64.zip",
-    "size": 164897961,
-    "sha256": "a042df5f983825cc580c91dea260351a792238e683cbb4ba5bbcea2a4fa4dfa6"
+    "url": "https://casteri.pro/studio-api/download/CASTERI-Instagram-0.4.38-Windows-x64.zip",
+    "size": 164904509,
+    "sha256": "f2a31a5efe876fc9f56cabc0d5186c9cd9767c18fdd6e15e0fcfa0e9f279d402"
   },
-  "signature": "1jyiKyKMNnr3ImMO4fXgjPYMk7X//OtoyymyCjXZ9ejCJaFXtoJwVr5k6v7hNa1WjQZmgh2yex+5sew7vT+FDw=="
+  "signature": "0ihDVEG5FxPHGqDuIWajrwopHtxmG/jXAaY7G1lPZvzROn2Dxgaha/ksR/P712++nzig3TPMi+QKggZp/fP+DQ=="
 }
