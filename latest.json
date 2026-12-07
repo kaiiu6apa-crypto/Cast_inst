@@ -1,19 +1,19 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.40",
-  "releasedAt": "2026-12-07T04:00:46.930Z",
-  "notes": "Casteri studio 0.4.40 — свойства EXE: Casteri Studio вместо Electron",
+  "version": "0.4.41",
+  "releasedAt": "2026-12-07T04:30:25.665Z",
+  "notes": "Casteri studio 0.4.41 — обновление приложения",
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.40.zip",
-    "size": 3385986,
-    "sha256": "c84cc3bb89b961728d7958f7e599a0f47426331f0d8d7038d88260e18fa49cbb"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.41.zip",
+    "size": 3385794,
+    "sha256": "a9b874e0561e5e15e3adeb2f88025314827eb7a93a99dcd8ec1c5dcb56105c40"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.40.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.40.exe",
+    "name": "Casteri-Studio-Setup-0.4.41.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.41.exe",
     "size": 165092352,
-    "sha256": "6c95ecf817a656bb97a77149368f16d0c29ecdafba52cb0fc9abee9a7d98181a"
+    "sha256": "5bc18dad64c499ad75cca1a4270ed7f4ba9360f8e9203ba68b96e650156dd071"
   },
-  "signature": "vPJOeCdK8mlAfDDeerDADhrawN5XDoAqch/M5prXcCng0YzpZMvQwsy9gl+fmhb7nEwOmcTcl0RO2I3v6EipCQ=="
+  "signature": "+o7vsfpevlZCY44uuzGKcW72Vyh4jdqilTYM3DDqQStjQ1xQLeB+pNa2g38mLZF/qlK5HZtkXtZTFtqjUyxxCQ=="
 }
