@@ -1,6 +1,7 @@
-# Casteri studio — сборки
+# Casteri studio — установщик
 
-Здесь лежат только собранные версии приложения и `latest.json` для автообновления.
+Здесь лежит установщик Casteri studio, пакет автообновления и `latest.json`.
+Скачайте `Casteri-Studio-Setup-<версия>.exe` и запустите: приложение установится и откроется.
 Исходный код закрыт и в этот репозиторий не попадает.
 
-Скачать последнюю версию: https://github.com/kaiiu6apa-crypto/casteri-releases/releases/latest
+Скачать последнюю версию: https://casteri.pro/studio-api/download/latest.exe
