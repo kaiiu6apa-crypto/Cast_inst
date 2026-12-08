@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.55",
-  "releasedAt": "2026-12-08T19:01:16.020Z",
-  "notes": "Casteri studio 0.4.55 — подпись Reels больше не теряется, комментарий ставится из профиля",
+  "version": "0.4.56",
+  "releasedAt": "2026-12-08T20:11:27.823Z",
+  "notes": "Casteri studio 0.4.56 — обновление приложения",
   "files": {
-    "package.json": "33615b1b6942d2489dccd889248777feb4822cea619f4a2610fe2880fe480f63",
-    "main.cjs": "8beb441bfba9b4aa0cbbfb6ee6f81dd76cbcd22b3bca4d2c458a012912d6f896",
+    "package.json": "c1c1748c19772711b2065b099de89c8c16f24080f3538b41ef9da880c0172837",
+    "main.cjs": "b10451afc0faf91945f1b0b815a1b7d487301020c5425a8712818e3f26009570",
     "core.cjs": "36288fa539bfe9a51a3f21edaf2e77e85c509c4083cf8973869344b4dc9b2a1f",
     "user-db.cjs": "2c72811e5cb32c0ed8df58eb970c2f3996e7575d02eddb694557220e3024a2b2",
     "adspower-profiles.cjs": "e5560a7d8f57b4fe8cd9b44ceb4ff3e0db5afa67ded66cfe2c0bf4acf773f10f",
@@ -26,7 +26,7 @@
     "profile-tasks.cjs": "2710925cbcdbda2911a4895c41ec917ddee0f0f755c9b3756fd7a389b89e38b7",
     "warm-session.cjs": "2219c2f6df89f631904c3fdab74b912e354a5b7731d35349bd8e0b992e42039e",
     "telegram-auth.cjs": "23a519796df376bd591102787e15adec4ae939f5c4c7fc5a14ed7920f5952793",
-    "preflight.cjs": "eb00937159db716180a20fd74a7bb3104bafc4218d238df8b269c90680f053b2",
+    "preflight.cjs": "f459b4d4aae99c0f63359d88db65cc3db4ac2cf1da8e193196752dcc903c0311",
     "cleanup.cjs": "3ca131b1528ed291195c2c0174ead7934665440cf1a430f2534701c7e9c9f9c3",
     "errors-ru.cjs": "b264b6eb3aa11d975ca5c2caaf30500999e18f9abbde8e47450b1cbb750548ad",
     "mail-code.cjs": "0c709bb835dbfdd9ee19dd0ce5546386293c96acca2fdb46333466c371ce0fe0",
@@ -34,7 +34,7 @@
     "mail-password.cjs": "ce2754c3c309a6bfaca7d25b661a322e0e98ccd738d60d742057e822ca2e262d",
     "monitor.cjs": "e3c9492591ea7f00e8f70f08f08fa099163c57f5882846d00b03c1531366d959",
     "password-change.cjs": "af217b78b26b4a063b85323146db10ee288c344d3cd4fda3c877eff5ab8c578a",
-    "instagram-web.cjs": "f1cb3ea9637c922f65a099cfd99a4cd08084f516972386e9d5d33f2887335943",
+    "instagram-web.cjs": "c2c97db30f3e85de55bb9cdada0f3194844202f12cce39941bee563a8a986f39",
     "insights.cjs": "1a3240000ce35ec5dda50b4d0ee394ec107aec82fd706bc578239adf02aa871f",
     "browser-stats.cjs": "c3826364a29b4707c4dd94f10b8e0a1eeb3143b752d3c81e20b582e81b244397",
     "browser-insights.cjs": "06ebebd0975e07e791101cb9c441b0c6b2797cdff2d93a4a62f45d7279b5bee5",
@@ -52,7 +52,7 @@
     "net-get.cjs": "ba7735e62989998c274a08c4b6f9c1bb450e86d2b0ab0803323bcffc77da1065",
     "zip.cjs": "0c5d104231e79d8eacc5e4e08b80b6db3c86b3011fbf9da2abe2c68e6c35050a",
     "update-widget.ps1": "2ce697861a4d2fa5dc1d383f78b3745fe69aa5ccb8a6378e5c80ff11bb7a60ef",
-    "install.cjs": "bcd0413af4ae10fae033bf4f216780a7791b9cb43e6eaff580d1992dc0e668f4",
+    "install.cjs": "0b78b05f5ef9a99d7b2dff1b7b0ecbe9ca95bae59d460eaa7bf4c72de7b9c6cd",
     "diagnostics.cjs": "257a41d72afa1bb192e7dabff668f6e0c94850929004aab5cacc4563d370dcbf",
     "watchdog.cjs": "8e6fc89e3800f776bd7303341dad2b72fa1d30f23ea1348d06aa2659c473a6ff",
     "guardian.cjs": "25d3628e32a54485a11ec6a41c37983ae66cc36e4cf142908585587bcdddd696",
@@ -83,15 +83,15 @@
     "worker/warmup-widget.ps1": "f77d7a57eb88d43ad7e1ae00b3e7a2aef7e16dd773d5f60202b6e5a77880f980"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.55.zip",
-    "size": 3454852,
-    "sha256": "50ddde0fad85c556a642900e734ea411401eb70313ac28face4be699936b016d"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.56.zip",
+    "size": 3456067,
+    "sha256": "007f75b869ad418c39bbf7a438c2d2a8933823a320dda22f1ffcf8c9641305be"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.55.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.55.exe",
-    "size": 165164544,
-    "sha256": "02cd89968dbe41dc3e88097f6c586c0524a75a935fa928dc6aec8e40094b3a97"
+    "name": "Casteri-Studio-Setup-0.4.56.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.56.exe",
+    "size": 165167616,
+    "sha256": "b3fce03cf04a7109c3588ecb38555f576cb8a84b203fccdcc91df69f2982dfc0"
   },
-  "signature": "MnqM9pHaKz8EKqHnxSe0EuR4jwWE5c1BdNenIQcW0882exU6tcy64q/QRskP+QIP9hYsuOZp0CyYQuzze+i4Dg=="
+  "signature": "NZQuOdi43DqPbIVVRo/8UduGebRrwwS67STnu1XgE3H4CWAM9cZqIDFsRvWkM/fx/Z0xXpxtqKn59KgKqNoeBg=="
 }
