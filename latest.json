@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.49",
-  "releasedAt": "2026-12-08T02:35:53.131Z",
-  "notes": "Casteri studio 0.4.49 — прогрев и публикации на паузе при закрытии; внешнее обновление не закрывает студию",
+  "version": "0.4.50",
+  "releasedAt": "2026-12-08T03:34:30.204Z",
+  "notes": "Casteri studio 0.4.50 — обновление приложения",
   "files": {
-    "package.json": "c41a8467a4eb9bcca35985bad67cc17eb058de5b10eb60308f565f3985a50749",
-    "main.cjs": "6219cc1cd5e79eb04899bdb849490d3046d35446199093e9820cfbca7eaf462a",
+    "package.json": "31c124fec637e677c80662cb46927c2bac419e6f04c9bcf6cffefd057785d3d0",
+    "main.cjs": "8b0f16df1ea7a73d7fce97f051fbc5202319eb7685588a5c5468474463f41b54",
     "core.cjs": "36288fa539bfe9a51a3f21edaf2e77e85c509c4083cf8973869344b4dc9b2a1f",
     "user-db.cjs": "2c72811e5cb32c0ed8df58eb970c2f3996e7575d02eddb694557220e3024a2b2",
     "adspower-profiles.cjs": "e5560a7d8f57b4fe8cd9b44ceb4ff3e0db5afa67ded66cfe2c0bf4acf773f10f",
@@ -17,7 +17,7 @@
     "schedule.ps1": "47603c8365dd92f6b244ea424f1b8bdd78805c8c15ea15f50d824aca188ea320",
     "schedule-warm.ps1": "f798bd0ee87c577f7a61de4e036c6a5e65f995f2c34bc234094ea47062f29da8",
     "schedule-publish.ps1": "2217ea199fc84338de5ac87094521294d1846927384b6fc41991d67b0781ff9e",
-    "autowarm.cjs": "e937df352eeb70ce5d859653ee6361840c12c00a0b73c960477fb0876f462d9d",
+    "autowarm.cjs": "67b6e7c3144ad28861f39510966acfb3492dcb25ec73a415b6bad6d6de0c6291",
     "carousels.cjs": "8e95326f069ab5e961b58120c03d370ae0ee4fd9deb16326dd625394fb9f339a",
     "schedule.cjs": "c0d3efb3635a8f8e5a11ed69a5f22467ca500b103a6a01cec6286968cd4c8d4a",
     "warm-gate.cjs": "e1a9a48d7884e8bf849dbd760b0b048960b092ed85b21bd730f4a78ccbaac255",
@@ -37,7 +37,7 @@
     "insights.cjs": "1a3240000ce35ec5dda50b4d0ee394ec107aec82fd706bc578239adf02aa871f",
     "browser-stats.cjs": "c3826364a29b4707c4dd94f10b8e0a1eeb3143b752d3c81e20b582e81b244397",
     "browser-insights.cjs": "06ebebd0975e07e791101cb9c441b0c6b2797cdff2d93a4a62f45d7279b5bee5",
-    "captions.cjs": "9a10b4081fe80f2b0117accabd98b713b956d250dac70453adc1810ebad1cfb1",
+    "captions.cjs": "86f582774e9b78c116e81d22916512d3e7c7dc835c8c0c599ce1fbe3953d03fe",
     "details.cjs": "be30d8be8fab160aa636ae4908a8ed076e2e614bd527aca6b4ff9e019f3723f9",
     "publishing.cjs": "c981f5f226da891a83be7c2bfcdbcdb39269b904d7134f37f28c0e821bf70668",
     "batch.cjs": "d2ccebfb5d939ba2152822b61fda27ac225ef4f1e57b8470680274c988ec4021",
@@ -62,8 +62,8 @@
     "ui/logo.png": "fe1cf9585a808c8b6011a0a57a9e3502baa0139262538ec017dd39e908ebae25",
     "ui/logo.svg": "b93f7e736fa73f6f793577ba994e7d1420704d0c4c112f03fcada79ada6ec26d",
     "ui/monitor.js": "aa5e44beae11f4d84d3b67b75c541c05d635e73f7b7b51594b46827ffb5a0cae",
-    "ui/style.css": "0b48368a7ab745006a0e5249ff0543fda9701a814ceba13206e846271edbefe2",
-    "ui/ui.js": "0f17ba4c9afc92424f3a9727e326385fe451497e861b77b6f15890e3345ffdd3",
+    "ui/style.css": "ad93c35ddb72c5770bd212003ca748ace8c08b239d7d8f6671c61e86ee25051c",
+    "ui/ui.js": "bf7018d8bca4649db8b496590f574a8a2c1dfda7d9ea9bfe75c8c5cb65126a77",
     "ui/warm-dashboard.js": "fb25410798a8fea3c82ed2c8d06a49e4c7bbcb96643d1dd05c9c8dc7a562d922",
     "worker/account-identity.cjs": "18be6b2b3a04d4f2e85345ca22fd0f3771774e5409df2a9df9617ac0318a63a8",
     "worker/ads-request.cjs": "d46a6cf2cc2985878b07f27b0748b1a46356bc11c052c75ac84821dab163c983",
@@ -79,15 +79,15 @@
     "worker/warmup-widget.ps1": "f77d7a57eb88d43ad7e1ae00b3e7a2aef7e16dd773d5f60202b6e5a77880f980"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.49.zip",
-    "size": 3427750,
-    "sha256": "d7f7d7b46b27f4b7024452c23e0bf83a6813d10a2ade3b3fd8e0f08c19e0d7fd"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.50.zip",
+    "size": 3428821,
+    "sha256": "837f0bce5bb16e762da32f19695f929465fda4c3c18c12c373f5d8b4750096f7"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.49.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.49.exe",
-    "size": 165136896,
-    "sha256": "2f2c6613065f9808d0277718f4ae354d1ca2f65a5cc45341927f502343467f4a"
+    "name": "Casteri-Studio-Setup-0.4.50.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.50.exe",
+    "size": 165137920,
+    "sha256": "d5a850feffb88a40eac3436185e91f654e7cd56e494e269ce7618b875b46f18f"
   },
-  "signature": "lFtD4XzajpGVYQxLwREmhzW/zxQe1UygkmxUw8jNm/IWLb3Uyq6zCsQADiHrj0xCqeLFuEpGK1y78FuYrQ9PDA=="
+  "signature": "eMWoC4RKtJG8DSzVBYPWcnEkZuQ8WH76Dy8v5slyqfxTH9pMRyUkNkPsAoZWrA1POCBMVdqmoa0fEF9bGXabAQ=="
 }
