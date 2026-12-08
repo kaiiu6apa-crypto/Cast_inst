@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.48",
-  "releasedAt": "2026-12-08T01:11:05.644Z",
-  "notes": "Casteri studio 0.4.48 — обновление приложения",
+  "version": "0.4.49",
+  "releasedAt": "2026-12-08T02:35:53.131Z",
+  "notes": "Casteri studio 0.4.49 — прогрев и публикации на паузе при закрытии; внешнее обновление не закрывает студию",
   "files": {
-    "package.json": "6178dc46dd4f68dade5988d3c9461c84ee999af47e0c92eccbb09fb42861fc2b",
-    "main.cjs": "a5c6f8430d369e2bc632dcb085e8d6d09b05e1108350ffd788b287727f449bcd",
+    "package.json": "c41a8467a4eb9bcca35985bad67cc17eb058de5b10eb60308f565f3985a50749",
+    "main.cjs": "6219cc1cd5e79eb04899bdb849490d3046d35446199093e9820cfbca7eaf462a",
     "core.cjs": "36288fa539bfe9a51a3f21edaf2e77e85c509c4083cf8973869344b4dc9b2a1f",
     "user-db.cjs": "2c72811e5cb32c0ed8df58eb970c2f3996e7575d02eddb694557220e3024a2b2",
     "adspower-profiles.cjs": "e5560a7d8f57b4fe8cd9b44ceb4ff3e0db5afa67ded66cfe2c0bf4acf773f10f",
@@ -19,11 +19,11 @@
     "schedule-publish.ps1": "2217ea199fc84338de5ac87094521294d1846927384b6fc41991d67b0781ff9e",
     "autowarm.cjs": "e937df352eeb70ce5d859653ee6361840c12c00a0b73c960477fb0876f462d9d",
     "carousels.cjs": "8e95326f069ab5e961b58120c03d370ae0ee4fd9deb16326dd625394fb9f339a",
-    "schedule.cjs": "f2b6568ee3c25d521096e7a74cf143c179191bc848681d65da9e64dbbeda55b7",
+    "schedule.cjs": "c0d3efb3635a8f8e5a11ed69a5f22467ca500b103a6a01cec6286968cd4c8d4a",
     "warm-gate.cjs": "e1a9a48d7884e8bf849dbd760b0b048960b092ed85b21bd730f4a78ccbaac255",
     "warm-budget.cjs": "a114eecff3c0df746f59beaba2b4aa4e3f14aa345e65e131a7b5da90d5b86cc8",
     "profile-tasks.cjs": "2710925cbcdbda2911a4895c41ec917ddee0f0f755c9b3756fd7a389b89e38b7",
-    "warm-session.cjs": "036aae10d5be8e29942cf157bba7166169bae409e8af4329c47906156faf10fd",
+    "warm-session.cjs": "2219c2f6df89f631904c3fdab74b912e354a5b7731d35349bd8e0b992e42039e",
     "telegram-auth.cjs": "23a519796df376bd591102787e15adec4ae939f5c4c7fc5a14ed7920f5952793",
     "preflight.cjs": "eb00937159db716180a20fd74a7bb3104bafc4218d238df8b269c90680f053b2",
     "cleanup.cjs": "3ca131b1528ed291195c2c0174ead7934665440cf1a430f2534701c7e9c9f9c3",
@@ -44,10 +44,10 @@
     "profile-tab.cjs": "4efef6a1b232f6474b38fb7de9ea3366aafc5c094832763a5132e8f2a982812e",
     "preload.cjs": "e324920b893b9c140447bd50e429e1b8ff0eb6b9975fefd082275a299ecc85a0",
     "stop-hook.cjs": "278bfaaca560acd418d769c763a38e0d19807b4ef1fb03a5ae162c8dccc34f70",
-    "update.cjs": "17830bc4620c350bc26b0253bc6e7f74cce37d870127271383fdc7e2534c9296",
+    "update.cjs": "929df49993d13c358d3d8b22879df9d9cc238583280d627cb8b7820eafd22a40",
     "update-manifest.cjs": "2ecdcb224a49606f743314f4ff1e4f7e30d0fa9633da741911331770c1bce4ab",
     "update-guard.cjs": "5c9576425634e9ce97b1d0dac40ffc4f19b026a992f831e3f7596a0b23dda04a",
-    "schedule-update.ps1": "1c8c1e12b56c4202edad33d67118e24c95ae1379b2319b7ed24b8eca3ca41e12",
+    "schedule-update.ps1": "5cb687169bcc8598c410bb9f381c8be22f9f7fe3e7bda59e2941a4793383d00d",
     "net-get.cjs": "ba7735e62989998c274a08c4b6f9c1bb450e86d2b0ab0803323bcffc77da1065",
     "zip.cjs": "0c5d104231e79d8eacc5e4e08b80b6db3c86b3011fbf9da2abe2c68e6c35050a",
     "update-widget.ps1": "2ce697861a4d2fa5dc1d383f78b3745fe69aa5ccb8a6378e5c80ff11bb7a60ef",
@@ -57,14 +57,14 @@
     "ui/adspower.png": "937269b907e53d4509d328f254f5c13d7e897bfc4ff45854b61d98a250e9e2ae",
     "ui/auth.js": "fdb616d39965d4af208ef4da334b28afff3b0abb42222c70d47a1d635b693bc5",
     "ui/index.html": "d98f46714e299151bded675188f67a156f3c7806e112b762cdf50d0a04cc0bc2",
-    "ui/journal.js": "b52b1e6b1df6f1d85cd469658b9f6510d746ecf9be22cdc12903875092d62311",
+    "ui/journal.js": "af7953528454000724634c14814c0c6151b4bf1607da765878d623734bea6ddf",
     "ui/logo.ico": "cd2bef09ed996599a4de5a9611f5e11fa24cb62fb0197bd8a1763cd9791c1f0c",
     "ui/logo.png": "fe1cf9585a808c8b6011a0a57a9e3502baa0139262538ec017dd39e908ebae25",
     "ui/logo.svg": "b93f7e736fa73f6f793577ba994e7d1420704d0c4c112f03fcada79ada6ec26d",
     "ui/monitor.js": "aa5e44beae11f4d84d3b67b75c541c05d635e73f7b7b51594b46827ffb5a0cae",
-    "ui/style.css": "3854553888201a8eb03f4bb5272ef1fcb85c9571677e16de3fe40555f38c8285",
-    "ui/ui.js": "8246b14c3a229c838070df9af7813a2aec6df562f419d6f3be16cbf66ee31613",
-    "ui/warm-dashboard.js": "5d9c97eb414270d37b7c98a9963cbbf30ab58d8db91c243f56d73e818b6b156f",
+    "ui/style.css": "0b48368a7ab745006a0e5249ff0543fda9701a814ceba13206e846271edbefe2",
+    "ui/ui.js": "0f17ba4c9afc92424f3a9727e326385fe451497e861b77b6f15890e3345ffdd3",
+    "ui/warm-dashboard.js": "fb25410798a8fea3c82ed2c8d06a49e4c7bbcb96643d1dd05c9c8dc7a562d922",
     "worker/account-identity.cjs": "18be6b2b3a04d4f2e85345ca22fd0f3771774e5409df2a9df9617ac0318a63a8",
     "worker/ads-request.cjs": "d46a6cf2cc2985878b07f27b0748b1a46356bc11c052c75ac84821dab163c983",
     "worker/instagram-warmup.mjs": "8039ba601aeafcaad961f827953375c0464a5b95f25d06e753cc264209f970ec",
@@ -79,15 +79,15 @@
     "worker/warmup-widget.ps1": "f77d7a57eb88d43ad7e1ae00b3e7a2aef7e16dd773d5f60202b6e5a77880f980"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.48.zip",
-    "size": 3424311,
-    "sha256": "f2e9b7c6898d813e0c6e7da186acfa7f236ae0eb108d13046f4c268048a09290"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.49.zip",
+    "size": 3427750,
+    "sha256": "d7f7d7b46b27f4b7024452c23e0bf83a6813d10a2ade3b3fd8e0f08c19e0d7fd"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.48.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.48.exe",
-    "size": 165133312,
-    "sha256": "a35fce53af938537449da0d1b9cb27414addc2c5bbcb7e82d4f02b5fed0a4d62"
+    "name": "Casteri-Studio-Setup-0.4.49.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.49.exe",
+    "size": 165136896,
+    "sha256": "2f2c6613065f9808d0277718f4ae354d1ca2f65a5cc45341927f502343467f4a"
   },
-  "signature": "GBKBAr8el7oaEGFNZgbWi2ja4opYwlI3+b7xg9tbNToY6+X0E/sbZBVMsq3LLvuFG86fWpxXH90MoFmA0lvbBQ=="
+  "signature": "lFtD4XzajpGVYQxLwREmhzW/zxQe1UygkmxUw8jNm/IWLb3Uyq6zCsQADiHrj0xCqeLFuEpGK1y78FuYrQ9PDA=="
 }
