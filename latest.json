@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.50",
-  "releasedAt": "2026-12-08T03:34:30.204Z",
-  "notes": "Casteri studio 0.4.50 — обновление приложения",
+  "version": "0.4.51",
+  "releasedAt": "2026-12-08T04:43:39.822Z",
+  "notes": "Casteri studio 0.4.51 — скрытый журнал жизни: причины закрытия окна, сторож и автовозврат студии",
   "files": {
-    "package.json": "31c124fec637e677c80662cb46927c2bac419e6f04c9bcf6cffefd057785d3d0",
-    "main.cjs": "8b0f16df1ea7a73d7fce97f051fbc5202319eb7685588a5c5468474463f41b54",
+    "package.json": "a0129340966c4ed01b439a433e7685c4d975841fa1d7ee3184a00d84f6f62436",
+    "main.cjs": "a0c4fc07671948cca891ca8148609ab4337dcf25be394820e6df091095d099c0",
     "core.cjs": "36288fa539bfe9a51a3f21edaf2e77e85c509c4083cf8973869344b4dc9b2a1f",
     "user-db.cjs": "2c72811e5cb32c0ed8df58eb970c2f3996e7575d02eddb694557220e3024a2b2",
     "adspower-profiles.cjs": "e5560a7d8f57b4fe8cd9b44ceb4ff3e0db5afa67ded66cfe2c0bf4acf773f10f",
@@ -51,8 +51,10 @@
     "net-get.cjs": "ba7735e62989998c274a08c4b6f9c1bb450e86d2b0ab0803323bcffc77da1065",
     "zip.cjs": "0c5d104231e79d8eacc5e4e08b80b6db3c86b3011fbf9da2abe2c68e6c35050a",
     "update-widget.ps1": "2ce697861a4d2fa5dc1d383f78b3745fe69aa5ccb8a6378e5c80ff11bb7a60ef",
-    "install.cjs": "170359b4dd618c89d1a1f2a04c9ea18430d221d321269a63075d497904ac61e7",
-    "app-files.cjs": "1ca8005efd42515bcc3aef8b831aee0ba2f2338278e6496360497d6bf1cd50c0",
+    "install.cjs": "bcd0413af4ae10fae033bf4f216780a7791b9cb43e6eaff580d1992dc0e668f4",
+    "diagnostics.cjs": "22cbc5ad0bec16a50ccdf787fa99276cd4aba0cd40f2f63d04d4b323d2fb8afa",
+    "watchdog.cjs": "8e6fc89e3800f776bd7303341dad2b72fa1d30f23ea1348d06aa2659c473a6ff",
+    "app-files.cjs": "ecdf4f822e893ce665433fc0f840e00629652172e3fb6303b71a34cac200eac9",
     "ui/account-notes.js": "1238527c9829bcea4f8b46d0ef468e9a09fe4d86a9f46e4ba2164fdf38a59e2e",
     "ui/adspower.png": "937269b907e53d4509d328f254f5c13d7e897bfc4ff45854b61d98a250e9e2ae",
     "ui/auth.js": "fdb616d39965d4af208ef4da334b28afff3b0abb42222c70d47a1d635b693bc5",
@@ -63,7 +65,7 @@
     "ui/logo.svg": "b93f7e736fa73f6f793577ba994e7d1420704d0c4c112f03fcada79ada6ec26d",
     "ui/monitor.js": "aa5e44beae11f4d84d3b67b75c541c05d635e73f7b7b51594b46827ffb5a0cae",
     "ui/style.css": "ad93c35ddb72c5770bd212003ca748ace8c08b239d7d8f6671c61e86ee25051c",
-    "ui/ui.js": "bf7018d8bca4649db8b496590f574a8a2c1dfda7d9ea9bfe75c8c5cb65126a77",
+    "ui/ui.js": "280fce9e26507dfcdc6e7147d7a0e71fd274ce0ffd9fd84d7f067cd0d8b28745",
     "ui/warm-dashboard.js": "fb25410798a8fea3c82ed2c8d06a49e4c7bbcb96643d1dd05c9c8dc7a562d922",
     "worker/account-identity.cjs": "18be6b2b3a04d4f2e85345ca22fd0f3771774e5409df2a9df9617ac0318a63a8",
     "worker/ads-request.cjs": "d46a6cf2cc2985878b07f27b0748b1a46356bc11c052c75ac84821dab163c983",
@@ -79,15 +81,15 @@
     "worker/warmup-widget.ps1": "f77d7a57eb88d43ad7e1ae00b3e7a2aef7e16dd773d5f60202b6e5a77880f980"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.50.zip",
-    "size": 3428821,
-    "sha256": "837f0bce5bb16e762da32f19695f929465fda4c3c18c12c373f5d8b4750096f7"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.51.zip",
+    "size": 3434559,
+    "sha256": "152276cfc6d9946dffba157496db9edec0e1be89526e60cc987eddfe88432326"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.50.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.50.exe",
-    "size": 165137920,
-    "sha256": "d5a850feffb88a40eac3436185e91f654e7cd56e494e269ce7618b875b46f18f"
+    "name": "Casteri-Studio-Setup-0.4.51.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.51.exe",
+    "size": 165144064,
+    "sha256": "071a2b959f15b0eec7c21278c71db0b6483b06b2b098fa2c9f484798e9976276"
   },
-  "signature": "eMWoC4RKtJG8DSzVBYPWcnEkZuQ8WH76Dy8v5slyqfxTH9pMRyUkNkPsAoZWrA1POCBMVdqmoa0fEF9bGXabAQ=="
+  "signature": "iUtHvWxhiuN6uLH8QQLtv0mrB4tqSSrRgA0HrlaG+il4baE1GBIzrPM0pMUlHtt6x/QaY0OA6zmu+OG+elPYDg=="
 }
