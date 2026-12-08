@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.52",
-  "releasedAt": "2026-12-08T05:40:51.851Z",
-  "notes": "Casteri studio 0.4.52 — сторож студии в Планировщике и установщик не закрывает чужое окно",
+  "version": "0.4.53",
+  "releasedAt": "2026-12-08T05:53:59.841Z",
+  "notes": "Casteri studio 0.4.53 — сторож студии регистрируется в Планировщике без detach",
   "files": {
-    "package.json": "fd81d056251e6f83a64565c743555bcb0921f4add6205eb2538fab13e304a905",
-    "main.cjs": "69528800606c8dab1edba12ecab073e7acdfd9ca46a4d2f71f430d354bfc5b91",
+    "package.json": "624903640cda6b910e24a28375d1096886b1ac038082fe171e83a6fda1fa4704",
+    "main.cjs": "fed801ea054a62340b5b74499332faf32fb095e93c85be1a0fc1dfc77267204b",
     "core.cjs": "36288fa539bfe9a51a3f21edaf2e77e85c509c4083cf8973869344b4dc9b2a1f",
     "user-db.cjs": "2c72811e5cb32c0ed8df58eb970c2f3996e7575d02eddb694557220e3024a2b2",
     "adspower-profiles.cjs": "e5560a7d8f57b4fe8cd9b44ceb4ff3e0db5afa67ded66cfe2c0bf4acf773f10f",
@@ -83,15 +83,15 @@
     "worker/warmup-widget.ps1": "f77d7a57eb88d43ad7e1ae00b3e7a2aef7e16dd773d5f60202b6e5a77880f980"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.52.zip",
-    "size": 3446522,
-    "sha256": "3fb3aadeea6bcb2ab61849e36097ac6ac7d569d0078f7e69541afbd4dc253841"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.53.zip",
+    "size": 3446548,
+    "sha256": "7a64878718349af31df998e849b4b25210ea2a38db096ef7ee33b9779ad4603d"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.52.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.52.exe",
+    "name": "Casteri-Studio-Setup-0.4.53.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.53.exe",
     "size": 165156352,
-    "sha256": "63dfbfcacf2e730ce2204b8383f1e5e246c5b27ed6155ee188f815c03af928f8"
+    "sha256": "c8cae5353f45358e8e7d409f4d7a3350aa46434a4f4cc7c6b1a80fd192b4c4e5"
   },
-  "signature": "8T2rF9Qy27JCaGZQxZ+k59sZQxEbVX+o/DeZ4ytuf/ro1fSUM5yG188OANPH05b4Zf3EXZ2FBrQSwutGehSGBA=="
+  "signature": "pYPRvKzCVLa7BtHL/GNzDeIiEEfQqYD1DdvbtFFvEXxjZAK9PRZebco5Xc/EqlgGe4pq4gcocTBDZfb3K7teAw=="
 }
