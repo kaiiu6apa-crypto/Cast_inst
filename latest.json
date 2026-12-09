@@ -1,17 +1,18 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.57",
-  "releasedAt": "2026-12-09T03:19:07.313Z",
-  "notes": "Casteri studio 0.4.57 — обновление приложения",
+  "version": "0.4.58",
+  "releasedAt": "2026-12-09T05:07:22.878Z",
+  "notes": "Casteri studio 0.4.58 — добавление аккаунта одной строкой и проверка прокси\n\n- Добавить аккаунт теперь можно одной строкой: вставьте данные и нажмите Enter — студия сама разберёт, где логин и пароль, где почта с паролем, а где ключ 2FA, в каком бы порядке они ни шли.\n- В окне добавления аккаунта появился блок «Прокси»: вставьте прокси HTTP или SOCKS5, нажмите «Проверить» — прокси запишется в выбранный профиль, а под полем появится зелёное «Готово» с кодом страны, русским названием страны и города и IP или красная причина. Если прокси в профиле уже стоит, видно его и кнопку «Заменить».\n- Сторож студии больше не мелькает окном консоли: проверка раз в минуту идёт скрыто, а после падения окно по-прежнему возвращается само.",
   "files": {
-    "package.json": "c74f81b5d8d139a8d6f035552dcdda3095fff23ddae9403f70022349860df9be",
-    "main.cjs": "80af8e4f8556ed01d15c35e3e007998c7d845e1e924fd64f47701179bdb6681a",
+    "package.json": "d17152758e6a01c223a355d6f7e24847eaf83da1650d2d0add261f398fd36775",
+    "main.cjs": "3d851a719209e1b9bc3123b437aabd3900384f937c274d685f0cc71904f084fb",
     "core.cjs": "36288fa539bfe9a51a3f21edaf2e77e85c509c4083cf8973869344b4dc9b2a1f",
     "user-db.cjs": "2c72811e5cb32c0ed8df58eb970c2f3996e7575d02eddb694557220e3024a2b2",
-    "adspower-profiles.cjs": "e5560a7d8f57b4fe8cd9b44ceb4ff3e0db5afa67ded66cfe2c0bf4acf773f10f",
+    "adspower-profiles.cjs": "39bf4b1ad84387503688d34cdc9ea979e0838b3e1c3b29d5bdc4f40207cb6ffc",
+    "proxy-check.cjs": "0da0fb943906c6333902b8381df93851ecb1db10e72d899ad16be6990053b959",
     "warm-journal.cjs": "14c308d90feeaa4584187c568a94167c1b288417eaa50bc03b9f5aa64a7f2a4c",
-    "account-notes.cjs": "1f9cd7c2bd0d8c656ef04d4d62e8923aecd0bcf725b4cc655219566dea5b76d6",
+    "account-notes.cjs": "49bc02d37cc1159f7edf639b2fa25110c6eaa4fa32546caa322e23eac54e1b1a",
     "account-login.cjs": "7b9ae34d2a7570307caa3a99d9fa1fa20dc7fea057728fd2127d0e0bef36c0fa",
     "account-check.cjs": "f8d99ab783055ce197635b784d882ac748e5d694e04e62be3de6a4c6b1683b0a",
     "overview.cjs": "dcf4bec71b7949943b4afeabb91618395b857feaccfca8d94091ee211a55ca9f",
@@ -58,8 +59,8 @@
     "diagnostics.cjs": "257a41d72afa1bb192e7dabff668f6e0c94850929004aab5cacc4563d370dcbf",
     "watchdog.cjs": "8e6fc89e3800f776bd7303341dad2b72fa1d30f23ea1348d06aa2659c473a6ff",
     "guardian.cjs": "25d3628e32a54485a11ec6a41c37983ae66cc36e4cf142908585587bcdddd696",
-    "app-files.cjs": "c3106e0886594ffa4560d5c2b57eb824c4f904f9cc9fefb975fcd10c562a97cb",
-    "ui/account-notes.js": "f5a5b8d217cc62e84037c6eca454935901124852b6fb9d5ca9bc41aa5086dff1",
+    "app-files.cjs": "b8721fff3b9d05ed3d387e9fbd6c2046e5c11ce162585abc93106543cbd61968",
+    "ui/account-notes.js": "8bf41bec20461537b7c0b2d058da255814365200c497e7c43ac91115cc7d55d8",
     "ui/adspower.png": "937269b907e53d4509d328f254f5c13d7e897bfc4ff45854b61d98a250e9e2ae",
     "ui/auth.js": "fdb616d39965d4af208ef4da334b28afff3b0abb42222c70d47a1d635b693bc5",
     "ui/index.html": "74f778e7920c214bbe6b2bef8b516ebd9ba32d4dcd4a2e7a94fd2e5d8dc26147",
@@ -68,9 +69,9 @@
     "ui/logo.png": "fe1cf9585a808c8b6011a0a57a9e3502baa0139262538ec017dd39e908ebae25",
     "ui/logo.svg": "b93f7e736fa73f6f793577ba994e7d1420704d0c4c112f03fcada79ada6ec26d",
     "ui/monitor.js": "aa5e44beae11f4d84d3b67b75c541c05d635e73f7b7b51594b46827ffb5a0cae",
-    "ui/style.css": "31f007e32bc851132febbd8087affbcf1833721ba49dd01026c346d2d196a55e",
-    "ui/ui.js": "e2e89438bfe461eb2be7f1e950471df3c7a5ef2c94c4943830fa30687b1054b0",
-    "ui/warm-dashboard.js": "fb25410798a8fea3c82ed2c8d06a49e4c7bbcb96643d1dd05c9c8dc7a562d922",
+    "ui/style.css": "cbdd0a2071d0ec4930246669e3b796768900cfa96a4ada98afcde2871edbc566",
+    "ui/ui.js": "e55edd2c1bb53d0e8e83a1e3b99a4a489345e47581bc17993c0d64d4249ec713",
+    "ui/warm-dashboard.js": "55368588726990cc5ed3d2c4cfd86f103a4ac395e31e16710baf968000cbbf34",
     "worker/account-identity.cjs": "fff7abea10c6b019e5f0e05b8b743c1b17352a96db09386fb758177e4ec0ce1e",
     "worker/ads-request.cjs": "d46a6cf2cc2985878b07f27b0748b1a46356bc11c052c75ac84821dab163c983",
     "worker/instagram-warmup.mjs": "0cf06ca0636cfc35c56d94581bcda650705c021c96f430aeb034d0a2c1e6848c",
@@ -85,15 +86,15 @@
     "worker/warmup-widget.ps1": "f77d7a57eb88d43ad7e1ae00b3e7a2aef7e16dd773d5f60202b6e5a77880f980"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.57.zip",
-    "size": 3469040,
-    "sha256": "7c29e1c00fad8b3f4b61d17867e4756ed417b152b0eeef0bccfaa098320cfae5"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.58.zip",
+    "size": 3477744,
+    "sha256": "21f0ab23d2ca189296750b0337f9e826eaefc9342089a81514c8c31663321642"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.57.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.57.exe",
-    "size": 165180928,
-    "sha256": "1a6c8111b0a950088aeba4cef32e09f840b5c40f13855add59f4861a41489bb2"
+    "name": "Casteri-Studio-Setup-0.4.58.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.58.exe",
+    "size": 165189632,
+    "sha256": "2768c9125573530e45a98ca0c84e0574c87373fbaba9c9c6477c4ee890415314"
   },
-  "signature": "SEJQX/PqP5Z98Eb4qdjuc9f686pAzy2Ii+1cWntEa1TxhFuAjzbPrGFk33ZTHnA0Dk1qbXUvI/uL3jCJD4npCA=="
+  "signature": "8AVbjw/lQ3zJCf2m5v5tIplclupGcZLiBs55pUu9pCM5PHulQ5osg9mboCEeN3iPIDqWySGvyS3lwQj0MqsCDg=="
 }
