@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.64",
-  "releasedAt": "2026-12-10T13:38:34.139Z",
-  "notes": "Студия во время прогрева и публикаций:\n- действия больше не выключаются: можно проверить и сохранить подключение AdsPower и PhoneGrid, обновить список профилей, привязать или отвязать папки Reels и каруселей, собрать план, проверить материалы, сгенерировать подписи, сохранить текст материала, обновить статистику, проверить аккаунты, сменить пароль, открыть и проверить профиль, отредактировать описание и фото;\n- действия, которым нужно окно профиля, выполняются сразу на свободных профилях, а занятые встают в очередь с понятной причиной и стартуют сами, когда окно освободится;\n- внизу отдельной строкой видно, какая ещё задача идёт рядом с прогревом;\n- второй сеанс прогрева при идущем сеансе по-прежнему не запускается: аккаунты не делят одно окно.\n\nМагазин:\n- новые цены: Start — 299 ₽, Popular — 450 ₽, Top — 560 ₽, Vip — 750 ₽;\n- в характеристиках тарифов — «Замена в случае блокировки по вине поставщика»;\n- у Popular и Top появилась подпись «Популярные», названия тарифов по центру и крупнее;\n- цветные точки и корона у названий убраны.\n\nКорзина и баннер:\n- корзина открывается ниже кнопок окна и видна целиком;\n- у фона баннера справа убрана пустая тёмная полоса.",
+  "version": "0.4.65",
+  "releasedAt": "2026-12-10T15:15:16.416Z",
+  "notes": "Публикации:\n- раздел «Публикации» показывает только активный запуск: при выключенном расписании цифры и таблица пустые, счётчик вкладки — 0;\n- на паузе строки аккаунтов остаются: после «Продолжить» публикации выйдут по плану;\n- остановленный план можно включить кнопкой «Включить расписание» — собирать его заново не нужно.\n\nАккаунты:\n- технический сбой проверки (AdsPower, окно профиля, сеть) больше не скрывает рабочий аккаунт: причина показывается сообщением, а карточка остаётся на странице;\n- у скрытого аккаунта есть «Вернуть» и «Удалить»: вернуть можно один аккаунт, удаление убирает логин, пароль, 2FA, куки и почту из студии (профиль AdsPower остаётся);\n- аккаунты на отлёжке и прогреве не считаются проблемными и не скрываются;\n- проверка Instagram точнее называет причину: капча, подтверждение личности, номер телефона или код подтверждения.\n\nПрогрев:\n- карточки аккаунтов в одной строке одной высоты; длинная ошибка прокручивается внутри и не растягивает карточку.\n\nМагазин:\n- у тарифа Start подпись «Поддержка» вместо «Поддержка 24/7».",
   "files": {
-    "package.json": "d52488e9accdc01cc466030ebf32d1d69937009b9bfec3c73d2a596793b8205c",
-    "main.cjs": "d0e1ba4ceb7973ec70e7eb63ea012964d5912976e6c00f49d91f9ec30b301c32",
+    "package.json": "cb058cfac48f32c6cd7404b5b3187e91e009462bb63a4c79f65f3a7bb54e14c8",
+    "main.cjs": "b5896539f658acad61cb14922b0c94c8a30f2353a5afaac3660ffe3886c4ecea",
     "core.cjs": "cd26e1853ba4671bfb7723b278d0d109f2fe8cd3fb49ece193c6283e08938eaa",
     "user-db.cjs": "2dbdd2ca693774c12a0e704769a7cc186f90bf08cebdeb82201f0a923bb674ef",
     "adspower-profiles.cjs": "2c1f5fc54cdee8160c68bc15aa571c3d7e6137c51533bf7969332b21cec845bc",
@@ -15,7 +15,7 @@
     "warm-journal.cjs": "19485306f1b17d9089b3f0734526e3ca7486a44654daa4beca1d24865e0c28d6",
     "account-notes.cjs": "49bc02d37cc1159f7edf639b2fa25110c6eaa4fa32546caa322e23eac54e1b1a",
     "account-login.cjs": "af2775958a472d22f7c3c8fdfc7b7a0b13c07d696a3879ae491cd694c3fcdc26",
-    "account-check.cjs": "68b33c42eecbba3486623f350a8dde64bd9902a893cc7af852b4bc581b673e93",
+    "account-check.cjs": "f53b0dacba80c82fa383e000d881730f69ec51e291c4ad4a53a8e94942e78b51",
     "overview.cjs": "dcf4bec71b7949943b4afeabb91618395b857feaccfca8d94091ee211a55ca9f",
     "schedule.ps1": "47603c8365dd92f6b244ea424f1b8bdd78805c8c15ea15f50d824aca188ea320",
     "schedule-warm.ps1": "f798bd0ee87c577f7a61de4e036c6a5e65f995f2c34bc234094ea47062f29da8",
@@ -65,23 +65,23 @@
     "watchdog.cjs": "8e6fc89e3800f776bd7303341dad2b72fa1d30f23ea1348d06aa2659c473a6ff",
     "guardian.cjs": "25d3628e32a54485a11ec6a41c37983ae66cc36e4cf142908585587bcdddd696",
     "app-files.cjs": "0da1850b39a07f94cbba7c54f7c8b30c8d5ffb0922338d2bc71b111e634c257f",
-    "ui/account-notes.js": "d6128e30a397c6f35eb631f77908827384d8ae166bc706ec15cf4287e8a74482",
+    "ui/account-notes.js": "c178163b33cd28c3c8bbdbdfb307d02c8e1461eaa8f85ef8d89f48b6b6b6008d",
     "ui/adspower.png": "937269b907e53d4509d328f254f5c13d7e897bfc4ff45854b61d98a250e9e2ae",
     "ui/auth.js": "fdb616d39965d4af208ef4da334b28afff3b0abb42222c70d47a1d635b693bc5",
     "ui/index.html": "04bb416c67987f95e100f8fa523fd9939cdae01268b677f92989099fb390619d",
-    "ui/journal.js": "643161dd27e2a28b6c42be468811da4f750f8317150020889911faef469e43b0",
+    "ui/journal.js": "8432e872ddcd6efa1e6ae288630b821252f01a005465f58a1115cfcf620f32a0",
     "ui/logo.ico": "cd2bef09ed996599a4de5a9611f5e11fa24cb62fb0197bd8a1763cd9791c1f0c",
     "ui/logo.png": "fe1cf9585a808c8b6011a0a57a9e3502baa0139262538ec017dd39e908ebae25",
     "ui/logo.svg": "b93f7e736fa73f6f793577ba994e7d1420704d0c4c112f03fcada79ada6ec26d",
     "ui/monitor.js": "7900de5323fe0c14af50a9db2468ca5466298a76ae81b9077fe94468088eddac",
     "ui/phonegrid.png": "a4f733d96321c7a893018609b952ead3dcf8fea8bf671fa83d01a0627bbf1fb3",
     "ui/shop-banner.png": "6ea7edc0cc8ee03a5cf035becff94d84f42c69c5a24bacde4eec86c0ca030150",
-    "ui/shop-data.js": "6257b4c4b8ea19b23c8e4180ccea05daba66cc3ab80cafaf63d2fd2e974ada88",
+    "ui/shop-data.js": "983ccd1e90a02409c6b6541018d558d6e2d649c912776f1ab630ed4ff540f6cc",
     "ui/shop.js": "c6dd5e2d906221c04880c60d22c8df5b0b49a7cd0eb84df732be1391ac9ae688",
-    "ui/style.css": "59c9595c6f6298f53abbde1f8f3fdb1996589c54d7b2304914dd3b946a2b9d6f",
-    "ui/ui.js": "6f190ca88fc1b2afd420a8f6e70ef3fe5cf58df55739bd0e59665dcdb91a6898",
-    "ui/warm-dashboard.js": "5dcc22c133e0d18d816aaa9c3099eb8ff7a13d94d6998d4243697c37ba1ecd10",
-    "worker/account-identity.cjs": "fad47f584aa44e4032996fd914d48fe63af72f35abe0e30e647645f2653dffbf",
+    "ui/style.css": "73f27ef7291a01fe9b9902885092127864236ae697b857cc77a5fa42b63832dd",
+    "ui/ui.js": "b3308d24c389990863a66c71c3ec327939d2fee951cb39165daa922df79ef96e",
+    "ui/warm-dashboard.js": "fa50ca87d215ddb9c37f44b10abcae5c1c9482ba98fa2d8e9e93da5f0f903ceb",
+    "worker/account-identity.cjs": "14a74b186db784ab92d9de14c783023732ae4ee57a6bfd33b521faaec64d87bd",
     "worker/ads-request.cjs": "55a73fd2a346f052e7635cdf3e11ebd908f65a88eeab24132c707e8b64d7b115",
     "worker/instagram-warmup.mjs": "1658d45ebab664ac2c1174c370ee0bac74be99d705d28cf3df5a03a6fefa0708",
     "worker/keywords.cjs": "a267b1c018d119af45a467cfa3b27718c3a6b15b58cec458926620bad77a517a",
@@ -95,15 +95,15 @@
     "worker/warmup-widget.ps1": "f77d7a57eb88d43ad7e1ae00b3e7a2aef7e16dd773d5f60202b6e5a77880f980"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.64.zip",
-    "size": 3906591,
-    "sha256": "ad0da8a53805c95bdca66f75fb67f891a8003f66824d6261f5a2f67f85374aec"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.65.zip",
+    "size": 3908561,
+    "sha256": "a6996a5412af20e4542ae39c6735e10c571656abc4ab9130dfd88d4669fea9c7"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.64.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.64.exe",
-    "size": 165619712,
-    "sha256": "90b254e7981ba68d7929b12c7cb78829ec2ca477e2dd3116317408988485b2e5"
+    "name": "Casteri-Studio-Setup-0.4.65.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.65.exe",
+    "size": 165621760,
+    "sha256": "28e4493fc70186f261210506c6df0a8f2334e62dd7c73f139435c8d69a10dd45"
   },
-  "signature": "4i/GwCzwjJlr0PbNEipWFOxv7UKbTomckyu2vCGsOjFANWjY85QKYgQOuFiAttwgu7z/l5ShUROuMuLUppO+AQ=="
+  "signature": "rE4Ya1CJUXx/Y7RxwlTJPiQyk9j4BGfymZGvp8ehoY4OUJb/Zu7RbVEkW7+lk3d1tYrQ+WJN3eSmiBaMNMzLCA=="
 }
