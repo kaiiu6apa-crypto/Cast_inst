@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.61",
-  "releasedAt": "2026-12-10T00:36:35.644Z",
-  "notes": "Casteri studio 0.4.61 — Поддержка: вопрос, идея и баг + ответы администратора",
+  "version": "0.4.62",
+  "releasedAt": "2026-12-10T02:56:19.890Z",
+  "notes": "Поддержка:\n- статусы «Взято в работу» и «Реализовано» теперь видны в окне поддержки;\n- при реализации идеи или устранении бага начисляется +3 дня к доступу;\n- до 5 обращений за 10 минут.",
   "files": {
-    "package.json": "2ae7a60ad26f2cf4eb63347fc65d689fa197bfa18331afd6fd700995a64427b3",
+    "package.json": "b7d13e8887c12be804740cb4cf88c48321ba7a18de083ed3f0665637d23b12ef",
     "main.cjs": "f93bb5cdc33fc5a208f49315f6033ea30b793b3416b5faa749f25314a502c85e",
     "core.cjs": "9429b3c4d2d3073d947c497f411b1b07b230db96da92468b00b1637fb8e897d3",
     "user-db.cjs": "2dbdd2ca693774c12a0e704769a7cc186f90bf08cebdeb82201f0a923bb674ef",
@@ -30,7 +30,7 @@
     "profile-tasks.cjs": "200b17c6062d2503554f70f3d8a6e62e9a65782190d89d9d68ca760101be91d1",
     "warm-session.cjs": "2219c2f6df89f631904c3fdab74b912e354a5b7731d35349bd8e0b992e42039e",
     "telegram-auth.cjs": "23a519796df376bd591102787e15adec4ae939f5c4c7fc5a14ed7920f5952793",
-    "support.cjs": "11b4011aa7a9b20dac0cbcf1d1c1f0b1e92ee324bb62be80219186ae220db148",
+    "support.cjs": "013c5bed1e2bcb5163f3e766af94f41b0768eaecbcceabc99b910a0d3420f655",
     "server/support-image.cjs": "4d367e7fcf08536cc1abaf23c09a2ea42c7cdc11d4a9561998a2e5b132e3d3c9",
     "preflight.cjs": "f459b4d4aae99c0f63359d88db65cc3db4ac2cf1da8e193196752dcc903c0311",
     "cleanup.cjs": "3ca131b1528ed291195c2c0174ead7934665440cf1a430f2534701c7e9c9f9c3",
@@ -75,8 +75,8 @@
     "ui/logo.svg": "b93f7e736fa73f6f793577ba994e7d1420704d0c4c112f03fcada79ada6ec26d",
     "ui/monitor.js": "5bb576d312336fac472d9c0ef29c7cc2f5e99b880cb2678a27af67aa226a7865",
     "ui/phonegrid.png": "a4f733d96321c7a893018609b952ead3dcf8fea8bf671fa83d01a0627bbf1fb3",
-    "ui/style.css": "d72b40e16609d5d8cc80e1718bd70d3c96f5cabedc233145137190e06b66686f",
-    "ui/ui.js": "e19f344bb3a5570dba826a120e7443c78563b9d8714bbf5a3ca5707d00319e2f",
+    "ui/style.css": "51734e7bb37003f62fcb176fbd5b2e57cda32b345fab19586aed6da4c40963ff",
+    "ui/ui.js": "7762d5cd2dc56784e053d4e7505b2e289ddf0c783ed418d5dacc82e44420d368",
     "ui/warm-dashboard.js": "443724b188b8cfc66d596aa98b0672bec979f3b6c8ab68dbc3558290a901449c",
     "worker/account-identity.cjs": "fad47f584aa44e4032996fd914d48fe63af72f35abe0e30e647645f2653dffbf",
     "worker/ads-request.cjs": "d46a6cf2cc2985878b07f27b0748b1a46356bc11c052c75ac84821dab163c983",
@@ -92,15 +92,15 @@
     "worker/warmup-widget.ps1": "f77d7a57eb88d43ad7e1ae00b3e7a2aef7e16dd773d5f60202b6e5a77880f980"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.61.zip",
-    "size": 3524466,
-    "sha256": "615db34eccb281dcb60be33bdbdacb6c2a0f743f58a220fdca8a9b0b7024fdb9"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.62.zip",
+    "size": 3525491,
+    "sha256": "689222eb2cc35b6f3936ba557f8bb4e488c23af748ac0b2d90520fedaad7a529"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.61.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.61.exe",
-    "size": 165237248,
-    "sha256": "bb51906afcd75868f8a455e0b676bb758b64f5eafb3aa1006082aa4dac9e615a"
+    "name": "Casteri-Studio-Setup-0.4.62.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.62.exe",
+    "size": 165238272,
+    "sha256": "582f2e061da539f4ecc968d8648d644e0ea74c6128a6e7f0f977eb401d9cf0b8"
   },
-  "signature": "nT74J1gLF6ghPM16Z6ZPXcF/9saXWUYgePthqUYdRflkPuCVmTmZxDJMCkemdjuOhcmXaaCe3oQYVPSrYHt/Dw=="
+  "signature": "Br7Ae3svocyQtTcBOb7GEjmpEX3MyyKdWb7+qTRQykVo9UDMkrI3xXQCNrHA+qMtV1ZINkJKtmarQvBuG6XUDg=="
 }
