@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.76",
-  "releasedAt": "2026-12-12T12:45:47.944Z",
+  "version": "0.4.77",
+  "releasedAt": "2026-12-12T13:42:02.125Z",
   "notes": "Новогоднее оформление:\n- логотип Casteri studio обновлён к праздникам — в шапке приложения, окне и установщике.\n\nПодписка:\n- в окне после теста и в окне «Подписка» может показываться скидка на подписку с процентом и датой окончания;\n- после указанной даты цена возвращается к обычной, бессрочная скидка действует до выключения;\n- кнопка «Связаться с администратором» отправляет заявку на подписку, статус заявки виден в окне;\n- доступ включается после подтверждения администратором, повторная заявка не нужна.\n\nПрофили антика:\n- «Создать профили» занимает свободные имена Instagram 1…30 по порядку: если удалены 2 и 3, сначала создаются они, затем следующие свободные.\n\nПроверка аккаунтов:\n- окно уведомлений Instagram больше не мешает задачам: студия сама нажимает «Включить»;\n- рабочий аккаунт больше не помечается проблемным, если Instagram не открыл профиль из-за окна или не показал ссылку на профиль.",
   "files": {
-    "package.json": "c2cb2f9ce42583d1267ee30f87d5fc7a5c7fb83ab391cb753498ea4233bcd673",
+    "package.json": "d6e22b72c69446ed19154f6f09bf2f35cd9665088743fab06fde40bfe84a7216",
     "main.cjs": "d3c3edb45608e88731dd4b7ff477eaddd4209f265cfaf89353438a0ca5aad8ae",
     "core.cjs": "cd26e1853ba4671bfb7723b278d0d109f2fe8cd3fb49ece193c6283e08938eaa",
     "user-db.cjs": "2785491ab03fa036095381172ce8f780f7b94342a1caf75c2dd800616893c45a",
@@ -47,7 +47,7 @@
     "human-click.cjs": "fafc4ff3ada54c405966772a2ffc3bd494eb90b12828d46acb75358f6e7ed312",
     "insights.cjs": "1a3240000ce35ec5dda50b4d0ee394ec107aec82fd706bc578239adf02aa871f",
     "browser-stats.cjs": "d3a6cee1e0805474e9a5c03be08afabbed8be9737d918b97b646df4b936c7b32",
-    "browser-insights.cjs": "56057f5773abea252c51d0886f9bd6f9793e03f76433f605703c96456942dcf8",
+    "browser-insights.cjs": "f7cb176f65b3c85462a45e8ef2f4018966079b206545bd6b47b350130c876d79",
     "captions.cjs": "86f582774e9b78c116e81d22916512d3e7c7dc835c8c0c599ce1fbe3953d03fe",
     "profile-copy.cjs": "52cf7379e2e587b5a7a882528dddc1544c5057786f7ab43c47b2020bb0d166a8",
     "profile-edit.cjs": "9eea9ba8364f9094ddb55ccc765cd8142d8da86e751f54a2e2abfa242afa63b2",
@@ -99,15 +99,15 @@
     "worker/warmup-widget.ps1": "f77d7a57eb88d43ad7e1ae00b3e7a2aef7e16dd773d5f60202b6e5a77880f980"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.76.zip",
-    "size": 4229658,
-    "sha256": "df34f390b72a8afb2c1d4f890fc3039aadba5837a56f3e6e2ad51c2d9b68afe1"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.77.zip",
+    "size": 4229661,
+    "sha256": "c9f079192d9aca2d03c35d4d1a082d78398c7146078f3a45fee7b3d34cf00be9"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.76.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.76.exe",
+    "name": "Casteri-Studio-Setup-0.4.77.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.77.exe",
     "size": 166139392,
-    "sha256": "a788d164a977dc96325c4e70f3f94b968ead3049aa73efc2251558381792ff51"
+    "sha256": "1165a9695fe5302f666e45076238d376572436709c357290f2877b120d49a6b7"
   },
-  "signature": "f49zR2yeOpj7Sq3CW6TsQc37GmaR5xQ57lOmWcfA4mwu+oeXXvr7DGkaJKjJd3pd1xZguXhnEkjJxU2U4GzHCw=="
+  "signature": "FoqzQ+7MTEaeGuhVOFEqFdRI6n5Xj3iwbwJfhNi9noOUWSs+O4u7TJy9vB6j9em6TFl9a9zDroLC0fVR9ibsCg=="
 }
