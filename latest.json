@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.78",
-  "releasedAt": "2026-12-12T16:33:42.640Z",
-  "notes": "Выход из аккаунта:\n- выход больше не ждёт короткие команды и фоновые задачи: студия сразу возвращается на окно входа;\n- если идёт прогрев или публикация, в окне выхода и в плашке названо, что именно мешает выйти.\n\nНовогоднее оформление:\n- логотип Casteri studio обновлён к праздникам — в шапке приложения, окне и установщике.\n\nПодписка:\n- в окне после теста и в окне «Подписка» может показываться скидка на подписку с процентом и датой окончания;\n- после указанной даты цена возвращается к обычной, бессрочная скидка действует до выключения;\n- кнопка «Связаться с администратором» отправляет заявку на подписку, статус заявки виден в окне;\n- доступ включается после подтверждения администратором, повторная заявка не нужна.\n\nПрофили антика:\n- «Создать профили» занимает свободные имена Instagram 1…30 по порядку: если удалены 2 и 3, сначала создаются они, затем следующие свободные.\n\nПроверка аккаунтов:\n- окно уведомлений Instagram больше не мешает задачам: студия сама нажимает «Включить»;\n- рабочий аккаунт больше не помечается проблемным, если Instagram не открыл профиль из-за окна или не показал ссылку на профиль.",
+  "version": "0.4.79",
+  "releasedAt": "2026-12-12T17:41:27.502Z",
+  "notes": "Карточка профиля:\n- слева, рядом с ником, видно, сколько дней доступа осталось;\n- строка аккаунтов стала короче: «9 из 30 аккаунтов».\n\nВыход из аккаунта:\n- выход больше не ждёт короткие команды и фоновые задачи: студия сразу возвращается на окно входа;\n- если идёт прогрев или публикация, в окне выхода и в плашке названо, что именно мешает выйти.\n\nНовогоднее оформление:\n- логотип Casteri studio обновлён к праздникам — в шапке приложения, окне и установщике.\n\nПодписка:\n- в окне после теста и в окне «Подписка» может показываться скидка на подписку с процентом и датой окончания;\n- после указанной даты цена возвращается к обычной, бессрочная скидка действует до выключения;\n- кнопка «Связаться с администратором» отправляет заявку на подписку, статус заявки виден в окне;\n- доступ включается после подтверждения администратором, повторная заявка не нужна.\n\nПрофили антика:\n- «Создать профили» занимает свободные имена Instagram 1…30 по порядку: если удалены 2 и 3, сначала создаются они, затем следующие свободные.\n\nПроверка аккаунтов:\n- окно уведомлений Instagram больше не мешает задачам: студия сама нажимает «Включить»;\n- рабочий аккаунт больше не помечается проблемным, если Instagram не открыл профиль из-за окна или не показал ссылку на профиль.",
   "files": {
-    "package.json": "29eab416d8ac2a54179af812fea215524ca761875babfca8b4bd3f8a989f1141",
-    "main.cjs": "38d22649202da9a7e5c09cb1d64563b01314048722213ffbddfd600ec0aa133b",
+    "package.json": "6df781c58ad5b2f9b2982f0cdf4fca1219eb5a29aa65a3c07d8a25c4e6d2bbec",
+    "main.cjs": "aa4b1b3bd4628c02dae8ab4032fc5dbb9554ea5f4608642aefbb5719f57094b2",
     "core.cjs": "cd26e1853ba4671bfb7723b278d0d109f2fe8cd3fb49ece193c6283e08938eaa",
     "user-db.cjs": "2785491ab03fa036095381172ce8f780f7b94342a1caf75c2dd800616893c45a",
     "trial-guard.cjs": "948ca6db7b7e5c92a558fd6eeb19817314c69be6e90aa4846c84ed1b4cee092a",
@@ -73,7 +73,7 @@
     "ui/account-notes.js": "7ba04ff90fe70062eabf94a2c8b0e036564e04dfcd34be4611910ff4f9583b23",
     "ui/adspower.png": "937269b907e53d4509d328f254f5c13d7e897bfc4ff45854b61d98a250e9e2ae",
     "ui/auth.js": "03c6bdb2bf484a096ebcb210fd0852f8fd3079c5595ef6c8c45699bd457e4f52",
-    "ui/index.html": "928724b9551134fe858cc64433a6278c082775ceca7fd5ee5d87a05c9380409b",
+    "ui/index.html": "0a7d5d6b80d36fd3ee1fdd88367cdb2c56b94276eac202e13ff29585c95e1dba",
     "ui/journal.js": "ccb815f27e5d11b1d27b8c25da9de247d587757041063b18ed4b792c2dca6eb2",
     "ui/logo.ico": "2401031e267fa45dd98b9387e39fccdaef1faf048378fce7e282c8da3afe8fc4",
     "ui/logo.png": "e21076eb04a1e7c40b81ebbdf7151ff86eb46c6d25b44c885530f8591c96bc88",
@@ -83,8 +83,8 @@
     "ui/shop-banner.png": "6ea7edc0cc8ee03a5cf035becff94d84f42c69c5a24bacde4eec86c0ca030150",
     "ui/shop-data.js": "983ccd1e90a02409c6b6541018d558d6e2d649c912776f1ab630ed4ff540f6cc",
     "ui/shop.js": "c6dd5e2d906221c04880c60d22c8df5b0b49a7cd0eb84df732be1391ac9ae688",
-    "ui/style.css": "b20179d858a294c6736ba100f0f62ab741326fd6311aeb38f7cb8fe3edf18921",
-    "ui/ui.js": "b8124ae1edb557c431265d188e15bd33e9ce60f60b17e052c6c2a4bf24c3a443",
+    "ui/style.css": "6a28b07dcaaa42ad451e99cd36eaa227b7cc7c0a9a1e535242ad6cd325ee73e7",
+    "ui/ui.js": "247b837d1652f379ad17dc571f56cbef8e8d9b9d8afb39774d3984e5158bda4b",
     "ui/warm-dashboard.js": "7dda23eb061f0c79e3b67fd1ada12a76a19fb4a23fcfdeed209d44569f2bcae5",
     "worker/account-identity.cjs": "e7adff764bd1efb7b210de89af520232af2a1362633beaf51e22008e4d15ed91",
     "worker/ads-request.cjs": "77213edd38dd4f5c3839f92b7c9bd1f20374becd748f6e0395404adf911fc412",
@@ -100,15 +100,15 @@
     "worker/warmup-widget.ps1": "f77d7a57eb88d43ad7e1ae00b3e7a2aef7e16dd773d5f60202b6e5a77880f980"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.78.zip",
-    "size": 4231766,
-    "sha256": "a61193e9b2d59de90af3fc8e0014adfc76c38d37be63df6e88918008e05b920d"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.79.zip",
+    "size": 4232165,
+    "sha256": "1fa2383b19925853319d0012e0d1971dcdd96672dda7d738e5d47cf5deb7e555"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.78.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.78.exe",
+    "name": "Casteri-Studio-Setup-0.4.79.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.79.exe",
     "size": 166141952,
-    "sha256": "8e6ac6ed01c0d72c79cca47195a7496f08e70c8bee7a2fd656b21eaccdd2fa7e"
+    "sha256": "b8ccd9bcb0e02cb64ae55377726eb4e3d65c013168bf9623b73a00a704378980"
   },
-  "signature": "IV+Zs4kWESrl1OdELJreBM27Ox3+Yl5STMkX2J0Kw2JaMybIdToNKzngVSwHv2N7/Re+QtNuuhysKIyBUlD2AQ=="
+  "signature": "f2MOfz/xjfolJfknxpVf+DelpK2sdKUsOO+f0yvWAeJ1nm5FpFyDVIa2o5dN91ECez0H5PxJt1KaT4wTy8PiAQ=="
 }
