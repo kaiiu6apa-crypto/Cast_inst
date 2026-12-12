@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.77",
-  "releasedAt": "2026-12-12T13:42:02.125Z",
-  "notes": "Новогоднее оформление:\n- логотип Casteri studio обновлён к праздникам — в шапке приложения, окне и установщике.\n\nПодписка:\n- в окне после теста и в окне «Подписка» может показываться скидка на подписку с процентом и датой окончания;\n- после указанной даты цена возвращается к обычной, бессрочная скидка действует до выключения;\n- кнопка «Связаться с администратором» отправляет заявку на подписку, статус заявки виден в окне;\n- доступ включается после подтверждения администратором, повторная заявка не нужна.\n\nПрофили антика:\n- «Создать профили» занимает свободные имена Instagram 1…30 по порядку: если удалены 2 и 3, сначала создаются они, затем следующие свободные.\n\nПроверка аккаунтов:\n- окно уведомлений Instagram больше не мешает задачам: студия сама нажимает «Включить»;\n- рабочий аккаунт больше не помечается проблемным, если Instagram не открыл профиль из-за окна или не показал ссылку на профиль.",
+  "version": "0.4.78",
+  "releasedAt": "2026-12-12T16:33:42.640Z",
+  "notes": "Выход из аккаунта:\n- выход больше не ждёт короткие команды и фоновые задачи: студия сразу возвращается на окно входа;\n- если идёт прогрев или публикация, в окне выхода и в плашке названо, что именно мешает выйти.\n\nНовогоднее оформление:\n- логотип Casteri studio обновлён к праздникам — в шапке приложения, окне и установщике.\n\nПодписка:\n- в окне после теста и в окне «Подписка» может показываться скидка на подписку с процентом и датой окончания;\n- после указанной даты цена возвращается к обычной, бессрочная скидка действует до выключения;\n- кнопка «Связаться с администратором» отправляет заявку на подписку, статус заявки виден в окне;\n- доступ включается после подтверждения администратором, повторная заявка не нужна.\n\nПрофили антика:\n- «Создать профили» занимает свободные имена Instagram 1…30 по порядку: если удалены 2 и 3, сначала создаются они, затем следующие свободные.\n\nПроверка аккаунтов:\n- окно уведомлений Instagram больше не мешает задачам: студия сама нажимает «Включить»;\n- рабочий аккаунт больше не помечается проблемным, если Instagram не открыл профиль из-за окна или не показал ссылку на профиль.",
   "files": {
-    "package.json": "d6e22b72c69446ed19154f6f09bf2f35cd9665088743fab06fde40bfe84a7216",
-    "main.cjs": "d3c3edb45608e88731dd4b7ff477eaddd4209f265cfaf89353438a0ca5aad8ae",
+    "package.json": "29eab416d8ac2a54179af812fea215524ca761875babfca8b4bd3f8a989f1141",
+    "main.cjs": "38d22649202da9a7e5c09cb1d64563b01314048722213ffbddfd600ec0aa133b",
     "core.cjs": "cd26e1853ba4671bfb7723b278d0d109f2fe8cd3fb49ece193c6283e08938eaa",
     "user-db.cjs": "2785491ab03fa036095381172ce8f780f7b94342a1caf75c2dd800616893c45a",
     "trial-guard.cjs": "948ca6db7b7e5c92a558fd6eeb19817314c69be6e90aa4846c84ed1b4cee092a",
@@ -32,6 +32,7 @@
     "warm-budget.cjs": "45039de845b778835d610cc5f51c110957bef8bc03df342f7c5141912f646ad4",
     "profile-tasks.cjs": "200b17c6062d2503554f70f3d8a6e62e9a65782190d89d9d68ca760101be91d1",
     "warm-session.cjs": "2219c2f6df89f631904c3fdab74b912e354a5b7731d35349bd8e0b992e42039e",
+    "work-reason.cjs": "01f83fd33b9afd6cc4699155815a30a856243f8dbacece8762a9376e8c0fe8fc",
     "telegram-auth.cjs": "953dc09cd63978359d41418434b730cb7b5044da3e83d866eded1ff327e83f7b",
     "support.cjs": "013c5bed1e2bcb5163f3e766af94f41b0768eaecbcceabc99b910a0d3420f655",
     "server/support-image.cjs": "4d367e7fcf08536cc1abaf23c09a2ea42c7cdc11d4a9561998a2e5b132e3d3c9",
@@ -68,7 +69,7 @@
     "diagnostics.cjs": "257a41d72afa1bb192e7dabff668f6e0c94850929004aab5cacc4563d370dcbf",
     "watchdog.cjs": "8e6fc89e3800f776bd7303341dad2b72fa1d30f23ea1348d06aa2659c473a6ff",
     "guardian.cjs": "25d3628e32a54485a11ec6a41c37983ae66cc36e4cf142908585587bcdddd696",
-    "app-files.cjs": "5f8e4b75c0c5ad606acf725b235b6ad02760bf42116d2632214eafa5c9b0ec77",
+    "app-files.cjs": "de97fd9ac852cfdfa4a21eb260bd142b389e11a988022fa9c5e10513512782c6",
     "ui/account-notes.js": "7ba04ff90fe70062eabf94a2c8b0e036564e04dfcd34be4611910ff4f9583b23",
     "ui/adspower.png": "937269b907e53d4509d328f254f5c13d7e897bfc4ff45854b61d98a250e9e2ae",
     "ui/auth.js": "03c6bdb2bf484a096ebcb210fd0852f8fd3079c5595ef6c8c45699bd457e4f52",
@@ -83,7 +84,7 @@
     "ui/shop-data.js": "983ccd1e90a02409c6b6541018d558d6e2d649c912776f1ab630ed4ff540f6cc",
     "ui/shop.js": "c6dd5e2d906221c04880c60d22c8df5b0b49a7cd0eb84df732be1391ac9ae688",
     "ui/style.css": "b20179d858a294c6736ba100f0f62ab741326fd6311aeb38f7cb8fe3edf18921",
-    "ui/ui.js": "ee876da96bfbac5a1c931d3e271df781994513eafa827e8af3d045ef38c084c0",
+    "ui/ui.js": "b8124ae1edb557c431265d188e15bd33e9ce60f60b17e052c6c2a4bf24c3a443",
     "ui/warm-dashboard.js": "7dda23eb061f0c79e3b67fd1ada12a76a19fb4a23fcfdeed209d44569f2bcae5",
     "worker/account-identity.cjs": "e7adff764bd1efb7b210de89af520232af2a1362633beaf51e22008e4d15ed91",
     "worker/ads-request.cjs": "77213edd38dd4f5c3839f92b7c9bd1f20374becd748f6e0395404adf911fc412",
@@ -99,15 +100,15 @@
     "worker/warmup-widget.ps1": "f77d7a57eb88d43ad7e1ae00b3e7a2aef7e16dd773d5f60202b6e5a77880f980"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.77.zip",
-    "size": 4229661,
-    "sha256": "c9f079192d9aca2d03c35d4d1a082d78398c7146078f3a45fee7b3d34cf00be9"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.78.zip",
+    "size": 4231766,
+    "sha256": "a61193e9b2d59de90af3fc8e0014adfc76c38d37be63df6e88918008e05b920d"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.77.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.77.exe",
-    "size": 166139392,
-    "sha256": "1165a9695fe5302f666e45076238d376572436709c357290f2877b120d49a6b7"
+    "name": "Casteri-Studio-Setup-0.4.78.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.78.exe",
+    "size": 166141952,
+    "sha256": "8e6ac6ed01c0d72c79cca47195a7496f08e70c8bee7a2fd656b21eaccdd2fa7e"
   },
-  "signature": "FoqzQ+7MTEaeGuhVOFEqFdRI6n5Xj3iwbwJfhNi9noOUWSs+O4u7TJy9vB6j9em6TFl9a9zDroLC0fVR9ibsCg=="
+  "signature": "IV+Zs4kWESrl1OdELJreBM27Ox3+Yl5STMkX2J0Kw2JaMybIdToNKzngVSwHv2N7/Re+QtNuuhysKIyBUlD2AQ=="
 }
