@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.74",
-  "releasedAt": "2026-12-12T08:17:52.403Z",
-  "notes": "Новогоднее оформление:\n- логотип Casteri studio обновлён к праздникам — в шапке приложения, окне и установщике.\n\nПодписка:\n- в окне после теста и в окне «Подписка» может показываться скидка на подписку с процентом и датой окончания;\n- после указанной даты цена возвращается к обычной, бессрочная скидка действует до выключения.",
+  "version": "0.4.75",
+  "releasedAt": "2026-12-12T09:52:59.431Z",
+  "notes": "Новогоднее оформление:\n- логотип Casteri studio обновлён к праздникам — в шапке приложения, окне и установщике.\n\nПодписка:\n- в окне после теста и в окне «Подписка» может показываться скидка на подписку с процентом и датой окончания;\n- после указанной даты цена возвращается к обычной, бессрочная скидка действует до выключения;\n- кнопка «Связаться с администратором» отправляет заявку на подписку, статус заявки виден в окне;\n- доступ включается после подтверждения администратором, повторная заявка не нужна.\n\nПрофили антика:\n- «Создать профили» занимает свободные имена Instagram 1…30 по порядку: если удалены 2 и 3, сначала создаются они, затем следующие свободные.",
   "files": {
-    "package.json": "cc3d421c5c30033c2a1bc05eccfaf53ce5fa07b8204c0671bab42e7f70db7af1",
-    "main.cjs": "c07fbeacbec50ae2b9a0232b897653d19f36eb4837aaab70b3a27994730c59cc",
+    "package.json": "370943e30b37573a02298ab3722996de7ef6b46a498ffcfd2036b0f288aa1623",
+    "main.cjs": "d3c3edb45608e88731dd4b7ff477eaddd4209f265cfaf89353438a0ca5aad8ae",
     "core.cjs": "cd26e1853ba4671bfb7723b278d0d109f2fe8cd3fb49ece193c6283e08938eaa",
-    "user-db.cjs": "9013889ec830fd692f1ddcfff0f32a7bd0a26abd9f973f20c332dea4a1d9794b",
+    "user-db.cjs": "2785491ab03fa036095381172ce8f780f7b94342a1caf75c2dd800616893c45a",
     "trial-guard.cjs": "948ca6db7b7e5c92a558fd6eeb19817314c69be6e90aa4846c84ed1b4cee092a",
-    "adspower-profiles.cjs": "cce79201b122df7c4a1dd9204621daedd6ce6c10c38628146fa7dd9c8abd2343",
+    "subscription-guard.cjs": "f25657ef622f4cdf3b09b9f91d3e6c5fdfe73408c8ed641ad43aed0b4dfe70db",
+    "adspower-profiles.cjs": "94cfbf4bcfe99339b61ce3e894d64baf74b1db242a74da5ebf4240f306bab55d",
     "phonegrid-profiles.cjs": "e0d109f4155f5a7087d9fb14626bae9610a46b69287da0a5293372f62ac965e5",
     "proxy-check.cjs": "f73c708baed69f338d162505be7bbde1eb5a97e28c4d0bfdeff7d74ef4ab9223",
     "proxy-ledger.cjs": "c7b161c774515dba0e14044eb1caef6eed5452e1b6d6fb42e3986d1240c02341",
@@ -67,7 +68,7 @@
     "diagnostics.cjs": "257a41d72afa1bb192e7dabff668f6e0c94850929004aab5cacc4563d370dcbf",
     "watchdog.cjs": "8e6fc89e3800f776bd7303341dad2b72fa1d30f23ea1348d06aa2659c473a6ff",
     "guardian.cjs": "25d3628e32a54485a11ec6a41c37983ae66cc36e4cf142908585587bcdddd696",
-    "app-files.cjs": "e2fc8470194c8ecd2ffbffce1a0d663a3d6897ba62ef53c4d4227f8efd008d09",
+    "app-files.cjs": "5f8e4b75c0c5ad606acf725b235b6ad02760bf42116d2632214eafa5c9b0ec77",
     "ui/account-notes.js": "7ba04ff90fe70062eabf94a2c8b0e036564e04dfcd34be4611910ff4f9583b23",
     "ui/adspower.png": "937269b907e53d4509d328f254f5c13d7e897bfc4ff45854b61d98a250e9e2ae",
     "ui/auth.js": "03c6bdb2bf484a096ebcb210fd0852f8fd3079c5595ef6c8c45699bd457e4f52",
@@ -81,8 +82,8 @@
     "ui/shop-banner.png": "6ea7edc0cc8ee03a5cf035becff94d84f42c69c5a24bacde4eec86c0ca030150",
     "ui/shop-data.js": "983ccd1e90a02409c6b6541018d558d6e2d649c912776f1ab630ed4ff540f6cc",
     "ui/shop.js": "c6dd5e2d906221c04880c60d22c8df5b0b49a7cd0eb84df732be1391ac9ae688",
-    "ui/style.css": "63b56648128907562736a6b6221edf831b5f83f38ac554baded42ae0006eab6f",
-    "ui/ui.js": "3e4ac22daa0890d368ba133a23ea1a8c1aeddcba185f45de447c3d27fa162d7c",
+    "ui/style.css": "b20179d858a294c6736ba100f0f62ab741326fd6311aeb38f7cb8fe3edf18921",
+    "ui/ui.js": "ee876da96bfbac5a1c931d3e271df781994513eafa827e8af3d045ef38c084c0",
     "ui/warm-dashboard.js": "7dda23eb061f0c79e3b67fd1ada12a76a19fb4a23fcfdeed209d44569f2bcae5",
     "worker/account-identity.cjs": "29605e9aef93c61012fbff5c24ed8c47aa10e2a95a6bf4d6a1753feb4ca44710",
     "worker/ads-request.cjs": "77213edd38dd4f5c3839f92b7c9bd1f20374becd748f6e0395404adf911fc412",
@@ -98,15 +99,15 @@
     "worker/warmup-widget.ps1": "f77d7a57eb88d43ad7e1ae00b3e7a2aef7e16dd773d5f60202b6e5a77880f980"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.74.zip",
-    "size": 4225599,
-    "sha256": "03e23e9f57399f496071f3150f9318fea7a9d7b4b09182c9a201a9db2fb9b965"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.75.zip",
+    "size": 4229230,
+    "sha256": "2d5f34cc0978f1e47efe962c49a0caf1d460aec1897920bdd64e645cd192d12e"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.74.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.74.exe",
-    "size": 166135296,
-    "sha256": "b66cd98573e6f2b1444aa4221274adb70e27ee7f0db11f501775a0dee4a76ed3"
+    "name": "Casteri-Studio-Setup-0.4.75.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.75.exe",
+    "size": 166139392,
+    "sha256": "68e59ff2da1fd462aeeb1be240237e4cce0a620031516e9c8ea127d632be6677"
   },
-  "signature": "0nHKCcY2bLJom+5CR2/P/NhP+CRr9+0RqJ0NfsBVUZKNBLRqJhmjaxCDopsMLuQqB4TAprGHd6AFZS3qkTtoBg=="
+  "signature": "vyQVNhlUXIXRH65GTFHyC0y0oCwjDhLmMN+d7CsCCHqBHcwKr4ivFiIKipg8fXhCL8DmI+E6y7jedS5mQ+O/AA=="
 }
