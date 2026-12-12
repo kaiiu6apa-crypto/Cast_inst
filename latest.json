@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.71",
-  "releasedAt": "2026-12-12T03:27:49.813Z",
+  "version": "0.4.72",
+  "releasedAt": "2026-12-12T04:13:40.059Z",
   "notes": "Аккаунты:\n- раздел стал компактным списком: на одном экране помещается 8–12 профилей, у каждого видны отлёжка и прогрев с полоской, код 2FA с копированием по клику, прокси с пометкой о перегрузе и почта для кодов;\n- справа появилась панель выбранного аккаунта: доступы с кнопками копирования, дата добавления, остаток отлёжки и прогрева, предупреждения и действия «Открыть и проверить», «Сменить пароль», «Заметки», «Открыть почту» — они всегда видны внизу панели;\n- над списком — вкладки «Активные», «Скрытые» и «Проблемы» со счётчиками, поиск по нику, почте, прокси и тегу и переключатель вида: компактный список или сетка;\n- при выборе нескольких аккаунтов появляется панель пакетных действий: редактирование фото и описаний, скрытие и возврат выбранных;\n- «Автопроверка» переехала в шапку раздела и показывает состояние цветной точкой; «Редактировать профили» и «Скрыть проблемные» — в меню «···» рядом с настройками;\n- теги, скрытие, проверка, почта, куки, прокси и пароли работают как раньше.\n\nМеню:\n- левое меню разложено по трём группам — «Операции», «Инфраструктура», «Аналитика и биллинг»; у «Аккаунтов» виден счётчик добавленных аккаунтов, под названием студии — версия.",
   "files": {
-    "package.json": "a5d19f066a23a4c1af3bd0936a1e432f967320550d542ccca60c4e3a8473fa51",
+    "package.json": "af571a72b0420c008c09ec58110298da2cf825cb0342777fa3a311de263d49e0",
     "main.cjs": "c42fabbd96d66773818c168a1f6e3e50222034c2e2c23f53e1ca3afd72f6ffc5",
     "core.cjs": "cd26e1853ba4671bfb7723b278d0d109f2fe8cd3fb49ece193c6283e08938eaa",
     "user-db.cjs": "2dbdd2ca693774c12a0e704769a7cc186f90bf08cebdeb82201f0a923bb674ef",
@@ -97,15 +97,15 @@
     "worker/warmup-widget.ps1": "f77d7a57eb88d43ad7e1ae00b3e7a2aef7e16dd773d5f60202b6e5a77880f980"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.71.zip",
+    "url": "https://casteri.pro/studio-api/update/app-0.4.72.zip",
     "size": 3941709,
-    "sha256": "f143d07277eff986fc3278ecc3c21b4d574d31dbd3cfe0743948ccf6266cf78c"
+    "sha256": "6dc4ddb3ab0e01223267a3ba0e7a6cef1be7ebf363fd8d4b4f3a8ae0eafeaff0"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.71.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.71.exe",
+    "name": "Casteri-Studio-Setup-0.4.72.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.72.exe",
     "size": 165655552,
-    "sha256": "32cc8c083ae754f084663e68b4eb1e1cd47c743512c469f041db52882ee544a7"
+    "sha256": "0731a797e7309400914b0d4381b3035e70c42b5562d6f36856a080dbadfcdbb5"
   },
-  "signature": "pGWlL/9BuuTdz07KHiGPRzVqA5QyckNg5NeA8+SrAkm3D7w7t5FylUiYie/XxX0bK1Wxddk4lcb7m1c8jhXSDA=="
+  "signature": "k5SUSzO8Vu/htq0GmGJEGq9y9QMN4K6pu8Cyl0lcKD3NiDCVEgpB7saIR0uAoGkNWiSi+XBMGpJjR75ItT6DBw=="
 }
