@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.88",
-  "releasedAt": "2026-12-15T07:28:11.526Z",
-  "notes": "Аккаунты:\n- в списке снова видны отлёжка, минуты прогрева и полоска готовности аккаунта.\n\nСтатистика:\n- сбор запускается только кнопкой «Собрать статистику» в шапке раздела: после прогрева и автопрогрева замеры больше не собираются;\n- за один запуск студия открывает до пяти профилей одновременно;\n- пока замеров нет, график, полоса показателей и лучшие публикации показывают демо-данные с подписью «Демо-данные до появления первой статистики»;\n- в окне «Ошибки сбора» без замеров вместо даты показывается прочерк.\n\nПрогрев:\n- в прогреве учитываются ключевые запросы и хэштеги, а иностранные публикации пропускаются;\n- длительность автопрогрева подбирается для каждого аккаунта отдельно;\n- причина сбоя показывается в карточке аккаунта по-русски, без общей формулировки «Ошибка»;\n- правка «Одновременно», ключевых запросов, реакций и комментариев сразу обновляет автопрогрев и показывает плашку «Автопрогрев обновился»;\n- подробные внутренние показатели сеанса убраны из карточки аккаунта;\n- галочки «Собрать статистику Reels после прогрева» больше нет.\n\nПодключения:\n- вкладка PhoneGrid показывает только мобильные профили — облачные телефоны; переключатель «Браузеры/Мобильные» больше не нужен;\n- «Создать профили» во вкладке PhoneGrid создаёт облачный телефон по тарифу уже существующего профиля и ставит ему имя Instagram N; если мобильных профилей в PhoneGrid нет, студия попросит создать один вручную;\n- прокси в PhoneGrid подставляются из профиля AdsPower с тем же именем — сразу при создании и автоматически при изменениях;\n- если удалить один профиль в PhoneGrid, студия сама создаст следующий по номеру (после Instagram 5 — Instagram 6) и поставит ему прокси Instagram 6 из AdsPower; автоматическая замена включается галочкой в блоке PhoneGrid, а удаление сразу нескольких профилей замену не запускает;\n- если PhoneGrid отказывает, причина показывается текстом — тариф, квота или настройки; долгое создание сообщает, что PhoneGrid не ответил вовремя.",
+  "version": "0.4.89",
+  "releasedAt": "2026-12-15T09:56:30.917Z",
+  "notes": "Хранилище:\n- превью роликов загружаются один раз и больше не загружаются заново после перезапуска студии;\n- превью появляются сразу целым экраном, а не по одному кадру: прокрутка папки с сотнями роликов больше не подвисает;\n- если ролик заменили новым файлом, превью обновится само.\n\nАккаунты:\n- в карточке аккаунта показывается настоящее фото профиля из Instagram, а не серая плашка с камерой;\n- после смены фото в правке профиля карточка сразу показывает новое фото.",
   "files": {
-    "package.json": "1b7f5078d757b34e12f35baf2bd10bcf1c5caaa1974f437acfa46dee3ba3e88c",
-    "main.cjs": "936df12d84186011d5ddbfb265d7a31ff61d772ae4036af5d43c2d2f6bef71d3",
+    "package.json": "da64a07e0b3a6cf00ea29825c594be1fcbf5e40e3fd5c0da6336cb780df74bc5",
+    "main.cjs": "8b1bd4361efd2eb64fb11735cb4bfd73070442df0ac9b0d6e05e17deb82d52e2",
     "core.cjs": "cd26e1853ba4671bfb7723b278d0d109f2fe8cd3fb49ece193c6283e08938eaa",
     "user-db.cjs": "2785491ab03fa036095381172ce8f780f7b94342a1caf75c2dd800616893c45a",
     "trial-guard.cjs": "948ca6db7b7e5c92a558fd6eeb19817314c69be6e90aa4846c84ed1b4cee092a",
@@ -46,7 +46,7 @@
     "browser-insights.cjs": "f7cb176f65b3c85462a45e8ef2f4018966079b206545bd6b47b350130c876d79",
     "captions.cjs": "86f582774e9b78c116e81d22916512d3e7c7dc835c8c0c599ce1fbe3953d03fe",
     "profile-copy.cjs": "52cf7379e2e587b5a7a882528dddc1544c5057786f7ab43c47b2020bb0d166a8",
-    "profile-edit.cjs": "9eea9ba8364f9094ddb55ccc765cd8142d8da86e751f54a2e2abfa242afa63b2",
+    "profile-edit.cjs": "2d67887cab8a3d3038fbf80ae69f1b81b1c83d0c407b8e0588be25292a19200a",
     "details.cjs": "5124b12a062e571414856981c5f738c681864774167649bd41a368bfb87aed9b",
     "publishing.cjs": "c981f5f226da891a83be7c2bfcdbcdb39269b904d7134f37f28c0e821bf70668",
     "thumbs.cjs": "cb3adb8e255bf95bd3b547475b9dba67604a1bba4393ca26aea566dc0ca3d333",
@@ -76,10 +76,10 @@
     "ui/shop-banner.png": "6ea7edc0cc8ee03a5cf035becff94d84f42c69c5a24bacde4eec86c0ca030150",
     "ui/shop-data.js": "983ccd1e90a02409c6b6541018d558d6e2d649c912776f1ab630ed4ff540f6cc",
     "ui/shop.js": "c6dd5e2d906221c04880c60d22c8df5b0b49a7cd0eb84df732be1391ac9ae688",
-    "ui/style.css": "0deae8807eaf469c449bf04c0d319eec64023b47158025623c5850a39033fa19",
-    "ui/ui.js": "fe6776bcedf5d80865258e56d11b21384e062efa54e33af9feef861355a425ed",
+    "ui/style.css": "fd05709839ea5706d9137614f5c52a6553954c4f73f790b061b04724fa8e17f5",
+    "ui/ui.js": "ca966cab08104bfb28e19a376e93af5369058ad25252d521cd7ae4234c0c2878",
     "ui/warm-dashboard.js": "47aa8f260be1387d018174881077f1fd21bd3b60917af0901e4e55d62a3f8af4",
-    "worker/account-identity.cjs": "dcd76d7b0ff603444035cab967f12d8a9a78b5be54b2070b2874c45c055ca2e4",
+    "worker/account-identity.cjs": "9d02ef186aee35017ceb8fe9b5db80eaea656608b36e168065ae3c0793df8fb9",
     "worker/ads-request.cjs": "77213edd38dd4f5c3839f92b7c9bd1f20374becd748f6e0395404adf911fc412",
     "worker/instagram-warmup.mjs": "d072ea91230e3ed04f3a84cebb4f130e5829cbeef179100c4e55d719b3bf4727",
     "worker/keywords.cjs": "a267b1c018d119af45a467cfa3b27718c3a6b15b58cec458926620bad77a517a",
@@ -92,15 +92,15 @@
     "worker/warmup-progress.mjs": "03d837045318e6394fb790ec750199cc2c4c8238f4caedf725b218e4a6a6f944"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.88.zip",
-    "size": 4233495,
-    "sha256": "380a82c098c07ea6fd1dc5bb3f3edbb9b7fdce57bc2348ae91bd6ec037d653a2"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.89.zip",
+    "size": 4234057,
+    "sha256": "73be3fe8ad08732b5c303986b7a479b16b1e599040cc44a400479e2be590b9fd"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.88.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.88.exe",
-    "size": 166143488,
-    "sha256": "17134b89f80ddc6c011e5ba5eeff424cbf31271aa698c708b07cd16ab1f177d2"
+    "name": "Casteri-Studio-Setup-0.4.89.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.89.exe",
+    "size": 166144000,
+    "sha256": "062beb5bc1f8b700c0258e22dc5a4571eaf455183920a7f8683732b17a1ac708"
   },
-  "signature": "8RaAIvwoYPiJyFYo/huDHxbWIjJDqjlRlZRvpAuBx/w59I1mTPtGGQeg8+RLJmqB9oq0ApSzehYM0WdQtZx/BA=="
+  "signature": "ymgzbdgKRVgeaD6ea3YHnQ/5y1uifK/FtSCySTlbBpNI/b4teUlhLeiRPI01RinyILJ18jaLUslMmhNyXAkGBw=="
 }
