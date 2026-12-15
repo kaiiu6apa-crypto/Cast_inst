@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.89",
-  "releasedAt": "2026-12-15T09:56:30.917Z",
-  "notes": "Хранилище:\n- превью роликов загружаются один раз и больше не загружаются заново после перезапуска студии;\n- превью появляются сразу целым экраном, а не по одному кадру: прокрутка папки с сотнями роликов больше не подвисает;\n- если ролик заменили новым файлом, превью обновится само.\n\nАккаунты:\n- в карточке аккаунта показывается настоящее фото профиля из Instagram, а не серая плашка с камерой;\n- после смены фото в правке профиля карточка сразу показывает новое фото.",
+  "version": "0.4.90",
+  "releasedAt": "2026-12-15T12:26:35.491Z",
+  "notes": "Хранилище:\n- превью роликов готовятся заранее в фоне, пока студия свободна: при открытии хранилища кадры уже под рукой;\n- если раздел с хранилищем закрыт, подготовка идёт вдвое медленнее и не мешает остальной работе; когда раздел открыт, кадры готовятся на полной скорости;\n- превью, не успевшее сохраниться при закрытии студии, больше не показывается битым — при следующем запуске оно готовится заново.\n\nПрогрев:\n- сессия состоит из поиска по ключевым запросам, просмотра авторов из поисковой выдачи и ленты Reels; поиск занимает 60–70% времени, профили — 20–30%, лента — 10–20%;\n- просмотр Explore, историй и сохранённого из прогрева убран; профили открываются только для просмотра, а реакции остаются в поиске и ленте;\n- авторы для профилей берутся только из найденных по теме результатов, а комментарии без русских слов не отправляются.",
   "files": {
-    "package.json": "da64a07e0b3a6cf00ea29825c594be1fcbf5e40e3fd5c0da6336cb780df74bc5",
-    "main.cjs": "8b1bd4361efd2eb64fb11735cb4bfd73070442df0ac9b0d6e05e17deb82d52e2",
+    "package.json": "ee9eaa9b8014638da7d815477f4d01e1284da3e177c77100d77c6502e65e736e",
+    "main.cjs": "7ba6ac910b370a93427f59d6d3d3f1c7bcfc74686710abac1877c1851423ecf9",
     "core.cjs": "cd26e1853ba4671bfb7723b278d0d109f2fe8cd3fb49ece193c6283e08938eaa",
     "user-db.cjs": "2785491ab03fa036095381172ce8f780f7b94342a1caf75c2dd800616893c45a",
     "trial-guard.cjs": "948ca6db7b7e5c92a558fd6eeb19817314c69be6e90aa4846c84ed1b4cee092a",
@@ -49,7 +49,8 @@
     "profile-edit.cjs": "2d67887cab8a3d3038fbf80ae69f1b81b1c83d0c407b8e0588be25292a19200a",
     "details.cjs": "5124b12a062e571414856981c5f738c681864774167649bd41a368bfb87aed9b",
     "publishing.cjs": "c981f5f226da891a83be7c2bfcdbcdb39269b904d7134f37f28c0e821bf70668",
-    "thumbs.cjs": "cb3adb8e255bf95bd3b547475b9dba67604a1bba4393ca26aea566dc0ca3d333",
+    "thumbs.cjs": "15f7defa2316f1fdd3982f234df262fc93fa987810192a4c2678734deeed3221",
+    "thumb-warmer.cjs": "c627fe1dd8f83018930350d87fad93918edccf1c50a9768c0e66605c0c2f42d0",
     "batch.cjs": "d2ccebfb5d939ba2152822b61fda27ac225ef4f1e57b8470680274c988ec4021",
     "profile-tab.cjs": "af09adf568b0322d50e37af8662078f33d48618bb8a15c01cb0b9166656be3ca",
     "preload.cjs": "5f6de4bca17a79e717cebce3bc7b58a91a07e3b60397b221ff00caa71969409c",
@@ -62,7 +63,7 @@
     "install.cjs": "53f8e30e5565225d41aafff69f5714f5501d19f545419cc9d938c1f734861741",
     "diagnostics.cjs": "fb51a910cdbb2a003806fc41c0824c489ef52442e235f66a8fc27d051e4c640c",
     "legacy-tasks.cjs": "1e2a0dd2de716c235ab028d01a8e4fa7d11fe89d881555c28e34c2b3bf4ca1c2",
-    "app-files.cjs": "9380f15eebb6686076e389a75b9f2de436ac8848e046e93eb7fbff50b084244b",
+    "app-files.cjs": "b9b143a0ddc61ec5a060305d036e90881e202eeaea1f726e889b9d58af2095e9",
     "ui/account-notes.js": "47df1e2f6076e5e1e967a40a3082013f758eaa94bd16ca038f5912c8f74168ea",
     "ui/adspower.png": "937269b907e53d4509d328f254f5c13d7e897bfc4ff45854b61d98a250e9e2ae",
     "ui/auth.js": "03c6bdb2bf484a096ebcb210fd0852f8fd3079c5595ef6c8c45699bd457e4f52",
@@ -77,30 +78,30 @@
     "ui/shop-data.js": "983ccd1e90a02409c6b6541018d558d6e2d649c912776f1ab630ed4ff540f6cc",
     "ui/shop.js": "c6dd5e2d906221c04880c60d22c8df5b0b49a7cd0eb84df732be1391ac9ae688",
     "ui/style.css": "fd05709839ea5706d9137614f5c52a6553954c4f73f790b061b04724fa8e17f5",
-    "ui/ui.js": "ca966cab08104bfb28e19a376e93af5369058ad25252d521cd7ae4234c0c2878",
+    "ui/ui.js": "bc4f5cfdc6cda8f429d086253acfd9132bfbb6e2b52df0099e829a5611c224e5",
     "ui/warm-dashboard.js": "47aa8f260be1387d018174881077f1fd21bd3b60917af0901e4e55d62a3f8af4",
     "worker/account-identity.cjs": "9d02ef186aee35017ceb8fe9b5db80eaea656608b36e168065ae3c0793df8fb9",
     "worker/ads-request.cjs": "77213edd38dd4f5c3839f92b7c9bd1f20374becd748f6e0395404adf911fc412",
-    "worker/instagram-warmup.mjs": "d072ea91230e3ed04f3a84cebb4f130e5829cbeef179100c4e55d719b3bf4727",
+    "worker/instagram-warmup.mjs": "f6f056d3fda078ce4ce8c66e31e41cb33f323d0e27f145cef3d71caa1a510d98",
     "worker/keywords.cjs": "a267b1c018d119af45a467cfa3b27718c3a6b15b58cec458926620bad77a517a",
     "worker/query-plan.cjs": "f2a8ca1a4eb588673d7509bdcae05cdce5bc14a04960a6bfa357127bcf7636cd",
     "worker/reel-language.mjs": "8e6b52810cea4e1f92a682ac7bf26410810a74a2bc2d071039b78d4972d5c6e5",
-    "worker/session-plan.mjs": "d90c9adbaf7d38867f702f4f2f3915d4d1103c2b25ff3c3d1c34e0421620ff3f",
+    "worker/session-plan.mjs": "79d5b402c181b7f51590ed4b7d9e492dbad7893c04186e5d1a363a741a2283ae",
     "worker/warm-comments.cjs": "3b162190dbbc5abb94fe81edb95606fcb63a0e9a8e7f8adba2db00687fc91ab1",
     "worker/warm-ledger.cjs": "8c9222e759cd15aace037f07107e5db8fbaa5728e64db5117e15ee77912a278f",
     "worker/warm-persona.cjs": "bbe51976c977920141ee817762494d09ee8186182d2face67aec3a6749afcd83",
     "worker/warmup-progress.mjs": "03d837045318e6394fb790ec750199cc2c4c8238f4caedf725b218e4a6a6f944"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.89.zip",
-    "size": 4234057,
-    "sha256": "73be3fe8ad08732b5c303986b7a479b16b1e599040cc44a400479e2be590b9fd"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.90.zip",
+    "size": 4237229,
+    "sha256": "897a62970da6c4eae70e978fc8adf578830cbc3d2034b162071c3a24af4cf300"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.89.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.89.exe",
-    "size": 166144000,
-    "sha256": "062beb5bc1f8b700c0258e22dc5a4571eaf455183920a7f8683732b17a1ac708"
+    "name": "Casteri-Studio-Setup-0.4.90.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.90.exe",
+    "size": 166147072,
+    "sha256": "2bc938c056d7443f8370a6790961346cb3a9220d5eb518ef8012ca073194ed17"
   },
-  "signature": "ymgzbdgKRVgeaD6ea3YHnQ/5y1uifK/FtSCySTlbBpNI/b4teUlhLeiRPI01RinyILJ18jaLUslMmhNyXAkGBw=="
+  "signature": "Zi28O+mvIw6Yrrc8PcWzZLyg4WGG0i//dn8QIBAWoSgBOFGNL0IEXfEalyrVqMFK4wA6LpXt/Kt6d5jjIfuvBQ=="
 }
