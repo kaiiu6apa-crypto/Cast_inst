@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.91",
-  "releasedAt": "2026-12-16T10:57:25.183Z",
-  "notes": "Аккаунты и ссылки\n• В «Аккаунтах» появились индикаторы типа аккаунта и наличия ссылки. В разделе «Ссылки» можно выбрать несколько аккаунтов, задать адреса и следить за результатом для каждого профиля.\n• Для PhoneGrid можно задать лимит телефонов и видеть, сколько мест осталось. При синхронизации студия проверяет уже назначенный прокси.\n• Список аккаунтов прокручивается до конца, даже если под ним есть доступные профили.\n\nПрогрев\n• Обновили настройки и журнал сеанса. Очередь учитывает выбранное число одновременных окон и оставшееся время при продолжении прогрева.\n\nМониторинг\n• Теперь видно, когда окно закрыто, связь потеряна или кадр устарел. Обновление кадров можно поставить на паузу.",
+  "version": "0.4.92",
+  "releasedAt": "2026-12-16T16:41:44.436Z",
+  "notes": "Уведомления и Telegram\n• Колокольчик в верхней панели показывает число непрочитанных уведомлений. В истории сохраняются последние 100 важных событий, включая результаты автопрогрева и публикаций, ответы поддержки и обновления.\n• Уведомления отмечаются прочитанными по мере просмотра и прокрутки списка. История сохраняется после перезапуска студии.\n• Рядом с колокольчиком появилась кнопка перехода в Telegram-канал.\n\nСсылки и статистика\n• Пока настраиваются ссылки, прогрев и публикации могут запускаться на свободных профилях. Если профиль или его прокси занят, задача ждёт в очереди.\n• При смене аккаунта в строке больше не появляется черновик ссылки предыдущего владельца.\n• В статистике подсказка о переходе на профессиональный аккаунт учитывает выбранный фильтр и перечисляет подходящие аккаунты. При быстром повторном открытии окно больше не остаётся пустым.",
   "files": {
-    "package.json": "9904cb973e0829aa77e80461221c80542eb5c8009a51f523fa448c20db9959bc",
-    "main.cjs": "9c2c1a06cc3670aea873160e51212fc2f6dd192e3a01bd97463c96003eeec167",
+    "package.json": "6e2af7da8944cff92bd90322e854eac957a2da086a6da9eec41846b871b68049",
+    "main.cjs": "385e2632af9bfcf11b7853fc7d63462cafaa723712d86eede85a2a6ad7751eee",
     "core.cjs": "cd26e1853ba4671bfb7723b278d0d109f2fe8cd3fb49ece193c6283e08938eaa",
     "user-db.cjs": "2785491ab03fa036095381172ce8f780f7b94342a1caf75c2dd800616893c45a",
     "trial-guard.cjs": "948ca6db7b7e5c92a558fd6eeb19817314c69be6e90aa4846c84ed1b4cee092a",
@@ -64,22 +64,24 @@
     "diagnostics.cjs": "fb51a910cdbb2a003806fc41c0824c489ef52442e235f66a8fc27d051e4c640c",
     "legacy-tasks.cjs": "1e2a0dd2de716c235ab028d01a8e4fa7d11fe89d881555c28e34c2b3bf4ca1c2",
     "app-files.cjs": "b9b143a0ddc61ec5a060305d036e90881e202eeaea1f726e889b9d58af2095e9",
-    "ui/account-links.js": "981416acb766de3054b2991314e91623808df07991bfaa67b781aa538f031084",
+    "ui/account-links.js": "95d245265bf902bf352836df41d8e294bfdb6085aa5b003662b6d410002be36e",
     "ui/account-notes.js": "088f5b123f79d85750a50094b849f9e74d57fd9ccd058b10f9ec392b6ecbf900",
     "ui/adspower.png": "937269b907e53d4509d328f254f5c13d7e897bfc4ff45854b61d98a250e9e2ae",
     "ui/auth.js": "03c6bdb2bf484a096ebcb210fd0852f8fd3079c5595ef6c8c45699bd457e4f52",
-    "ui/index.html": "6224f71c685f3751b106bf6a8c54975770653e358698b48b3b4d44386a3a6c36",
+    "ui/index.html": "ccc2fe373a1395fde60b79925eb1b93a01c1bd60506fbec5cc6ee02866c1bfc5",
     "ui/journal.js": "8ec568858d0733f34f71a00b11876641309e1439d1fb5d9aad503ba8a6fbe199",
     "ui/logo.ico": "2401031e267fa45dd98b9387e39fccdaef1faf048378fce7e282c8da3afe8fc4",
     "ui/logo.png": "e21076eb04a1e7c40b81ebbdf7151ff86eb46c6d25b44c885530f8591c96bc88",
     "ui/logo.svg": "95c7bac77f96e4462ed771874699a1c64f8b542822d7a08ebcba54ad8c9f81d4",
     "ui/monitor.js": "9a94f0e4f5dd44a8e2e86bfd15699721b0b8cdb477781ce2a25d8fc23cabf725",
+    "ui/notifications.css": "46ab4a0c057a96c9e966d9e80effc062a4f51d5b4d7906c9df5bc9f24e91d099",
+    "ui/notifications.js": "77e3859b51e6c9925f36c336b2d49b5985ee35ef2fb555c7912be757a627dacc",
     "ui/phonegrid.png": "a4f733d96321c7a893018609b952ead3dcf8fea8bf671fa83d01a0627bbf1fb3",
     "ui/shop-banner.png": "6ea7edc0cc8ee03a5cf035becff94d84f42c69c5a24bacde4eec86c0ca030150",
     "ui/shop-data.js": "983ccd1e90a02409c6b6541018d558d6e2d649c912776f1ab630ed4ff540f6cc",
     "ui/shop.js": "c6dd5e2d906221c04880c60d22c8df5b0b49a7cd0eb84df732be1391ac9ae688",
-    "ui/style.css": "3b1bf30dc4bba6a4f576f03c02e959579dfe23f4acc3cd1d802377f5a2572f95",
-    "ui/ui.js": "68cf1719337b9687e6c7035cd6d125408336835899e27fa521decb2cf9ecd8a4",
+    "ui/style.css": "d25dbe5b39a0e66c48d39f252fe8ba527da969b410f46d9b6905d0fa24bfedbb",
+    "ui/ui.js": "ed82fbe58f439d11a600cd31cb2bfe30364bfbfff62dd7d2e337f891570b5008",
     "ui/warm-dashboard.js": "de5144360bd4484a62c1d573d847446ebcb3b58a884c586c93362db05b1b69ce",
     "worker/account-identity.cjs": "edf1e2aca5ef1428844f49042aa99bb3c8ec94871bf52589f5e128f71eec0919",
     "worker/account-links.cjs": "c690ec360a55fc1dac4cb6f2aff82c9c7d2d1e387fa540143590ce11f6326739",
@@ -90,7 +92,7 @@
     "worker/keywords.cjs": "a267b1c018d119af45a467cfa3b27718c3a6b15b58cec458926620bad77a517a",
     "worker/link-phones.cjs": "f7c401632d86b4df169ff02f5aa2576c1c9615d1f1869cf27ef9f54e91b0631c",
     "worker/phonegrid-app.cjs": "81b0300556f6f67cebe8217b4f521fa237c5a3c1ae5edc71cefee39f648ecbd0",
-    "worker/phonegrid-store.exe": "f6cf81db9ea42cb3ff0fe1a123e349d173f5acc8d261fdfcd5ecaab7cfb35706",
+    "worker/phonegrid-store.exe": "44ef7de954ac76528567fb80512d3d18d77873236e9a928eb083fa27ea2d7543",
     "worker/query-plan.cjs": "f2a8ca1a4eb588673d7509bdcae05cdce5bc14a04960a6bfa357127bcf7636cd",
     "worker/reel-language.mjs": "8e6b52810cea4e1f92a682ac7bf26410810a74a2bc2d071039b78d4972d5c6e5",
     "worker/session-plan.mjs": "79d5b402c181b7f51590ed4b7d9e492dbad7893c04186e5d1a363a741a2283ae",
@@ -100,15 +102,15 @@
     "worker/warmup-progress.mjs": "708e79914829c7e9db60f6db0febe455a3f00b0365f75d804ccdcd90b68ff23e"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.91.zip",
-    "size": 4286329,
-    "sha256": "58f158c409ee6aca750dc1bf5986fa48b02b4666810608795569fa7c46d1e1c6"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.92.zip",
+    "size": 4294910,
+    "sha256": "e9a6ed8b1d8cb753154ba932c3ae5a4572b044cc33cb8937d3b213a174b57c74"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.91.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.91.exe",
-    "size": 166196224,
-    "sha256": "649f321214044b434bb8454243d3ee65b2943865e0996369e1a4a682a83fe023"
+    "name": "Casteri-Studio-Setup-0.4.92.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.92.exe",
+    "size": 166204928,
+    "sha256": "8381f92ddfb0dd02fe30839e10ef346e1cdc0b960b0261abefa73ace74f3fea3"
   },
-  "signature": "zkha9/L0JF6UnDrOThFQBFjCM12iShSioGqpb7NjvKL3hasQu5PnQShnNBdOYzJk6oOX34A9rpzIYap+ntpHAw=="
+  "signature": "5E07ixNSr5e22KEboOMPGtD8f7T0AJ2CVfVqBp33hTfUW4m0G0RzBhkNJacxae8niQjuuaUafpemifOSJ4KGCA=="
 }
