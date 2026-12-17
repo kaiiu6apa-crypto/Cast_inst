@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.95",
-  "releasedAt": "2026-12-17T11:46:54.356Z",
-  "notes": "Интерфейс и PhoneGrid\n• Обновили оформление студии, разделов «Аккаунты» и «Ссылки». Баланс перенесли в верхнюю панель. В «Аккаунтах» добавили счётчики готовности, в «Ссылках» обновили внешний вид фильтров и блока занятости PhoneGrid.\n• Перед каждой очередью студия заново проверяет Instagram в PhoneGrid и ждёт закрытия магазина. Если после смены языка Instagram закрылся, студия открывает его снова и при необходимости просит войти вручную.\n• Пометка «Можно удалять» учитывает результаты ранее подтверждённых сеансов и сохраняется при повторной проверке, если подтверждённая ссылка не изменилась.",
+  "version": "0.4.96",
+  "releasedAt": "2026-12-17T12:54:58.031Z",
+  "notes": "Панели и счётчики Casteri studio\n• В «Аккаунтах» увеличили счётчики. Теперь видно, сколько активных аккаунтов готовы к работе и сколько ещё проходят подготовку. Фильтр «Проблемы» теперь стоит перед «Скрытыми».\n• В «Ссылках» выделили выбранный фильтр и обновили оформление таблицы и панели PhoneGrid.\n• Обновили оформление панелей по всей студии, включая «Мониторинг», «Публикации», «Прогрев» и «Статистику».",
   "files": {
-    "package.json": "2a00b022eb5b6a72a6edf480eb8b09120d48d7047be763a9d2553178f7226812",
+    "package.json": "933628f3df7ae5d5094e5d3fd5d5554425d1e22a95e491af4115d5aa421d1fd0",
     "main.cjs": "37da145fa360dc416fe469f35ab978a7ff482aaefef0475b42d5fa3be0c169f2",
     "core.cjs": "cd26e1853ba4671bfb7723b278d0d109f2fe8cd3fb49ece193c6283e08938eaa",
     "user-db.cjs": "2785491ab03fa036095381172ce8f780f7b94342a1caf75c2dd800616893c45a",
@@ -65,7 +65,7 @@
     "legacy-tasks.cjs": "1e2a0dd2de716c235ab028d01a8e4fa7d11fe89d881555c28e34c2b3bf4ca1c2",
     "app-files.cjs": "b9b143a0ddc61ec5a060305d036e90881e202eeaea1f726e889b9d58af2095e9",
     "ui/account-links.js": "8913f63ffef33fe61a2c49eae0d9d18929d2f71aa7de392b72e71d13bcfde8ce",
-    "ui/account-notes.js": "10cb1de1134170a1d78ad2f07326e4780eccd189169d2a1a854b2ed286a4bafe",
+    "ui/account-notes.js": "eb7b1101c46fbb7356349ff279e7b1702caace19d26676af880c6b28b86a4500",
     "ui/adspower.png": "937269b907e53d4509d328f254f5c13d7e897bfc4ff45854b61d98a250e9e2ae",
     "ui/auth.js": "03c6bdb2bf484a096ebcb210fd0852f8fd3079c5595ef6c8c45699bd457e4f52",
     "ui/index.html": "820f756d87f23b6ac10bfcd9e405f29270d50f66271dc5a0d51689cc150396bc",
@@ -80,10 +80,10 @@
     "ui/shop-banner.png": "6ea7edc0cc8ee03a5cf035becff94d84f42c69c5a24bacde4eec86c0ca030150",
     "ui/shop-data.js": "983ccd1e90a02409c6b6541018d558d6e2d649c912776f1ab630ed4ff540f6cc",
     "ui/shop.js": "c6dd5e2d906221c04880c60d22c8df5b0b49a7cd0eb84df732be1391ac9ae688",
-    "ui/studio-accounts.css": "e987dc895e83497dcefd62cbbea2ed04f71d40438b9794e5fcc71fe0f9ec0ee1",
-    "ui/studio-links.css": "2f74d402c4cb3d5dab34cdf31f987b00961f40294420fb19c4653558dde3a2b7",
+    "ui/studio-accounts.css": "8557bf7ee8aaf5e89a256cc31caa4c7a116ac55811b290efb0895da9e6bba89d",
+    "ui/studio-links.css": "19050044132074337f2fc0783b52bbd246621deefb24f7ce4782332a70eb0e7b",
     "ui/studio-shell.css": "ac1a0799c27b63245bdeaceb5274b412017791b75fa7ee8604f087b4bffb2a78",
-    "ui/studio-theme.css": "a12352f92bb3d99088f3ca483caa4c492afc362e458320dc76909f6c0446daf6",
+    "ui/studio-theme.css": "474b431642d830035321fc05f8f27552a8e0b6f361c86f8426f80e8799bdd478",
     "ui/style.css": "b34921c7c4f82ebdbecd4642938ae1b2d5881ffdfc4c1d5273312860b79e6cb4",
     "ui/ui.js": "ed82fbe58f439d11a600cd31cb2bfe30364bfbfff62dd7d2e337f891570b5008",
     "ui/warm-dashboard.js": "de5144360bd4484a62c1d573d847446ebcb3b58a884c586c93362db05b1b69ce",
@@ -96,7 +96,7 @@
     "worker/keywords.cjs": "a267b1c018d119af45a467cfa3b27718c3a6b15b58cec458926620bad77a517a",
     "worker/link-phones.cjs": "8216e0acca45452c3195c50a9f91e64e3a53ab1fc50ce4798305afb0964bd5d7",
     "worker/phonegrid-app.cjs": "9d8eee6af973300496207bfefbd63a3551475b28c46be86a419605847c5588f0",
-    "worker/phonegrid-store.exe": "b4eca43ac416c3edff71736c04fb46a1947afee3b0a03769cc34e7faf01b115b",
+    "worker/phonegrid-store.exe": "ee32452c5e9ae02f43768159fc8282dab10c1ebe166aa1856cebb7eea5e012b3",
     "worker/query-plan.cjs": "f2a8ca1a4eb588673d7509bdcae05cdce5bc14a04960a6bfa357127bcf7636cd",
     "worker/reel-language.mjs": "8e6b52810cea4e1f92a682ac7bf26410810a74a2bc2d071039b78d4972d5c6e5",
     "worker/session-plan.mjs": "79d5b402c181b7f51590ed4b7d9e492dbad7893c04186e5d1a363a741a2283ae",
@@ -106,15 +106,15 @@
     "worker/warmup-progress.mjs": "708e79914829c7e9db60f6db0febe455a3f00b0365f75d804ccdcd90b68ff23e"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.95.zip",
-    "size": 4310247,
-    "sha256": "5231e38b013515c0fff1b0a84613105465127ac67063e872a34bf2d24b30dffb"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.96.zip",
+    "size": 4312310,
+    "sha256": "53bf562b91ece87b3ad35b48c67e904bc34eafc6d478d1ab1f90b3c68077360e"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.95.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.95.exe",
-    "size": 166220288,
-    "sha256": "299de1e01baaa2e0900c96ccf0250a1783cfbe327cf7f73543452ea5e7723cb7"
+    "name": "Casteri-Studio-Setup-0.4.96.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.96.exe",
+    "size": 166222336,
+    "sha256": "aa3344ec0e1e6d84748029abc22ffe249b370ac8c401ec87e6ad7e3aceb656eb"
   },
-  "signature": "qT4I+mKHxHL6zKKPHUgbo4uUDMq9m9IoMyAXZmZjD0FprxOOBgEkqo/vc5m2MAUTzit2brxUvunCkBi9x5aRCg=="
+  "signature": "q/XbvoEyqMZHL7aJASuuxwaOgopSOsuaEKbuuyF8K4WElCZ1KUKyKPnn3NKLMr083qdbhPYgE6Q5H60j/xbgBw=="
 }
