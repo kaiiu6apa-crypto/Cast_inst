@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.92",
-  "releasedAt": "2026-12-16T16:41:44.436Z",
-  "notes": "Уведомления и Telegram\n• Колокольчик в верхней панели показывает число непрочитанных уведомлений. В истории сохраняются последние 100 важных событий, включая результаты автопрогрева и публикаций, ответы поддержки и обновления.\n• Уведомления отмечаются прочитанными по мере просмотра и прокрутки списка. История сохраняется после перезапуска студии.\n• Рядом с колокольчиком появилась кнопка перехода в Telegram-канал.\n\nСсылки и статистика\n• Пока настраиваются ссылки, прогрев и публикации могут запускаться на свободных профилях. Если профиль или его прокси занят, задача ждёт в очереди.\n• При смене аккаунта в строке больше не появляется черновик ссылки предыдущего владельца.\n• В статистике подсказка о переходе на профессиональный аккаунт учитывает выбранный фильтр и перечисляет подходящие аккаунты. При быстром повторном открытии окно больше не остаётся пустым.",
+  "version": "0.4.93",
+  "releasedAt": "2026-12-17T00:56:44.360Z",
+  "notes": "Ссылки и PhoneGrid\n• При запуске настройки ссылок студия переключает PhoneGrid на «Приложения», если открыт другой раздел.\n• Если на карточке Instagram в магазине уже написано «Добавлено», студия сразу завершает проверку магазина. Исправлена ошибка, из-за которой настройка ссылок могла остановиться на этом шаге.\n• Если Instagram ещё не добавлен, студия нажимает «Добавить» один раз и ждёт появления надписи «Добавлено».",
   "files": {
-    "package.json": "6e2af7da8944cff92bd90322e854eac957a2da086a6da9eec41846b871b68049",
+    "package.json": "029930f428a3a2e1198ecaef984c35d794522ffe4a500f222e847cc50bc13d5d",
     "main.cjs": "385e2632af9bfcf11b7853fc7d63462cafaa723712d86eede85a2a6ad7751eee",
     "core.cjs": "cd26e1853ba4671bfb7723b278d0d109f2fe8cd3fb49ece193c6283e08938eaa",
     "user-db.cjs": "2785491ab03fa036095381172ce8f780f7b94342a1caf75c2dd800616893c45a",
@@ -91,8 +91,8 @@
     "worker/instagram-warmup.mjs": "58c68dd06d9d8f33d6837ec94f6a4a09d1bc9dc360b799add5d850a84554a9c7",
     "worker/keywords.cjs": "a267b1c018d119af45a467cfa3b27718c3a6b15b58cec458926620bad77a517a",
     "worker/link-phones.cjs": "f7c401632d86b4df169ff02f5aa2576c1c9615d1f1869cf27ef9f54e91b0631c",
-    "worker/phonegrid-app.cjs": "81b0300556f6f67cebe8217b4f521fa237c5a3c1ae5edc71cefee39f648ecbd0",
-    "worker/phonegrid-store.exe": "44ef7de954ac76528567fb80512d3d18d77873236e9a928eb083fa27ea2d7543",
+    "worker/phonegrid-app.cjs": "c91e5a2a9b580152bd56a23d80c126ec6fa69f8de409843cc748dccd361aa4fb",
+    "worker/phonegrid-store.exe": "871961e2f5edba19ac03e8a5ca18d9b329688b4f157d86ec936d1a04409c314d",
     "worker/query-plan.cjs": "f2a8ca1a4eb588673d7509bdcae05cdce5bc14a04960a6bfa357127bcf7636cd",
     "worker/reel-language.mjs": "8e6b52810cea4e1f92a682ac7bf26410810a74a2bc2d071039b78d4972d5c6e5",
     "worker/session-plan.mjs": "79d5b402c181b7f51590ed4b7d9e492dbad7893c04186e5d1a363a741a2283ae",
@@ -102,15 +102,15 @@
     "worker/warmup-progress.mjs": "708e79914829c7e9db60f6db0febe455a3f00b0365f75d804ccdcd90b68ff23e"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.92.zip",
-    "size": 4294910,
-    "sha256": "e9a6ed8b1d8cb753154ba932c3ae5a4572b044cc33cb8937d3b213a174b57c74"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.93.zip",
+    "size": 4294719,
+    "sha256": "ace5d1f608df51ce817dcf98b419d44b51e8eb3384031ea3ac6e24504baff7fd"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.92.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.92.exe",
+    "name": "Casteri-Studio-Setup-0.4.93.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.93.exe",
     "size": 166204928,
-    "sha256": "8381f92ddfb0dd02fe30839e10ef346e1cdc0b960b0261abefa73ace74f3fea3"
+    "sha256": "3ff2a6caa02180defdb11621d3ecb4852ae9e2e824583aaacc4287db98aa5877"
   },
-  "signature": "5E07ixNSr5e22KEboOMPGtD8f7T0AJ2CVfVqBp33hTfUW4m0G0RzBhkNJacxae8niQjuuaUafpemifOSJ4KGCA=="
+  "signature": "fnPjf4ZREbSD1K/NHhSBWmezwYhcEAhjbEsl99XV/JVBpHCXMGobACfBQU7eFBPtz/VPDTDc8cZ+Kg61Z9WqDw=="
 }
