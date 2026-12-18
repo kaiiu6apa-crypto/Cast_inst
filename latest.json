@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "product": "casteri-studio",
-  "version": "0.4.96",
-  "releasedAt": "2026-12-17T12:54:58.031Z",
+  "version": "0.4.97",
+  "releasedAt": "2026-12-18T09:21:01.242Z",
   "notes": "Панели и счётчики Casteri studio\n• В «Аккаунтах» увеличили счётчики. Теперь видно, сколько активных аккаунтов готовы к работе и сколько ещё проходят подготовку. Фильтр «Проблемы» теперь стоит перед «Скрытыми».\n• В «Ссылках» выделили выбранный фильтр и обновили оформление таблицы и панели PhoneGrid.\n• Обновили оформление панелей по всей студии, включая «Мониторинг», «Публикации», «Прогрев» и «Статистику».",
   "files": {
-    "package.json": "933628f3df7ae5d5094e5d3fd5d5554425d1e22a95e491af4115d5aa421d1fd0",
+    "package.json": "7b119ff78a1dd001d183f4ad800fdacb3202134472b2dc0ac7c6f4b2e1b8ea3f",
     "main.cjs": "37da145fa360dc416fe469f35ab978a7ff482aaefef0475b42d5fa3be0c169f2",
     "core.cjs": "cd26e1853ba4671bfb7723b278d0d109f2fe8cd3fb49ece193c6283e08938eaa",
     "user-db.cjs": "2785491ab03fa036095381172ce8f780f7b94342a1caf75c2dd800616893c45a",
@@ -88,15 +88,15 @@
     "ui/ui.js": "ed82fbe58f439d11a600cd31cb2bfe30364bfbfff62dd7d2e337f891570b5008",
     "ui/warm-dashboard.js": "de5144360bd4484a62c1d573d847446ebcb3b58a884c586c93362db05b1b69ce",
     "worker/account-identity.cjs": "edf1e2aca5ef1428844f49042aa99bb3c8ec94871bf52589f5e128f71eec0919",
-    "worker/account-links.cjs": "35b8eefe76973a429c2837694c138424c83eb1011c1f9569112cf08047af020e",
+    "worker/account-links.cjs": "0a49791b21917ebf366f1cf84ae47c00293d953a9105a9137583bc337baa2e73",
     "worker/ads-request.cjs": "77213edd38dd4f5c3839f92b7c9bd1f20374becd748f6e0395404adf911fc412",
     "worker/instagram-labels.cjs": "e7f59ca78ae209bf06a02d2590d0dfdb9235be4e792900cea9e8b65ff1d9c251",
-    "worker/instagram-mobile.cjs": "062a640d2672cce65f3eeb9febac9bfb15cb6ad0e03dedd7d9283e150d0f94be",
+    "worker/instagram-mobile.cjs": "5ed57468f3d7892d675473f88dd22e2878d843e61a10f4ca2cb44e9937bfe1b6",
     "worker/instagram-warmup.mjs": "58c68dd06d9d8f33d6837ec94f6a4a09d1bc9dc360b799add5d850a84554a9c7",
     "worker/keywords.cjs": "a267b1c018d119af45a467cfa3b27718c3a6b15b58cec458926620bad77a517a",
     "worker/link-phones.cjs": "8216e0acca45452c3195c50a9f91e64e3a53ab1fc50ce4798305afb0964bd5d7",
     "worker/phonegrid-app.cjs": "9d8eee6af973300496207bfefbd63a3551475b28c46be86a419605847c5588f0",
-    "worker/phonegrid-store.exe": "ee32452c5e9ae02f43768159fc8282dab10c1ebe166aa1856cebb7eea5e012b3",
+    "worker/phonegrid-store.exe": "6970092b2bb128fd38c3f12fdcc32220b92310a8b5f3ee13db7401d990f25c48",
     "worker/query-plan.cjs": "f2a8ca1a4eb588673d7509bdcae05cdce5bc14a04960a6bfa357127bcf7636cd",
     "worker/reel-language.mjs": "8e6b52810cea4e1f92a682ac7bf26410810a74a2bc2d071039b78d4972d5c6e5",
     "worker/session-plan.mjs": "79d5b402c181b7f51590ed4b7d9e492dbad7893c04186e5d1a363a741a2283ae",
@@ -106,15 +106,15 @@
     "worker/warmup-progress.mjs": "708e79914829c7e9db60f6db0febe455a3f00b0365f75d804ccdcd90b68ff23e"
   },
   "package": {
-    "url": "https://casteri.pro/studio-api/update/app-0.4.96.zip",
-    "size": 4312310,
-    "sha256": "53bf562b91ece87b3ad35b48c67e904bc34eafc6d478d1ab1f90b3c68077360e"
+    "url": "https://casteri.pro/studio-api/update/app-0.4.97.zip",
+    "size": 4312711,
+    "sha256": "dc1a0160d11c494c6db0d5c0d5f3f921366de0b2358aa039a6d9abd9db0c9a64"
   },
   "installer": {
-    "name": "Casteri-Studio-Setup-0.4.96.exe",
-    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.96.exe",
-    "size": 166222336,
-    "sha256": "aa3344ec0e1e6d84748029abc22ffe249b370ac8c401ec87e6ad7e3aceb656eb"
+    "name": "Casteri-Studio-Setup-0.4.97.exe",
+    "url": "https://casteri.pro/studio-api/download/Casteri-Studio-Setup-0.4.97.exe",
+    "size": 166222848,
+    "sha256": "9c3bd7f6326d2a2a2f92ae7058873ffb868ccde0a1c9eebd01f219163681b7c3"
   },
-  "signature": "q/XbvoEyqMZHL7aJASuuxwaOgopSOsuaEKbuuyF8K4WElCZ1KUKyKPnn3NKLMr083qdbhPYgE6Q5H60j/xbgBw=="
+  "signature": "v00QGWr0p6835iqoZTzq6UfyHTRxC3zpsLgNo8xT+KiBRgv3EJrgh5oDIDbysaMRdw1wT+3CsQ+ww0xb1Md8Dw=="
 }
